@@ -125,3 +125,17 @@ Standard loss components can be cited, not formalized.
 7. Theoretical implications
 8. Practical implications
 9. Limitations and future work
+
+
+---
+
+## Introduction — 2026-07 修订版职能定义（ELF 论文会话确立，覆盖上文相应条目）
+
+- **P1 动机**：任务 → 量化证据（带引文的数字）→ 排除最显然的替代路线 → 推出必然结论 → 引入模型家族 → 缺口句。每句一个逻辑动作；关键词预埋（committing / continue / committed past 在 P1 各出现一次，供 P2 复用）。
+- **P2 挑战**：Issue 标签式；每个 issue 内部"定义 → 概念直觉（不是实验证据）→ 裸问句"。问句无 "seeks to answer" 脚手架，且只能用已引入的概念。第二个 issue 定义为第一个方案的结构性代价（因果链而非并列清单）。
+- **P3 文献分诊**：路线图句（三类点名）→ 每类"定义句（含一个具体技术例子）+ However 批驳句"。批驳只用公开事实或概念直觉，不引自己的实验节/附录。收束保留 "Existing studies show ... Thus, we need a novel perspective ..."。
+- **P4 直觉溯源（职能重定义：不是方法预览）**：每个 issue 走"真实文献先例（带引文）→ 为何适用于本设定 → This yields <概念名>"三步；不写机制细节，不引后续章节；key insight 加粗句收束全段。
+- **P5 贡献列表**：不设 problem formulation 条目；声明落到具体骨干（ELF）防过度泛化；每条"是什么/达成什么"各一句。
+- **全局**：每句最多一个转折或推进；缩写首现展开全称；术语与学界语义冲突时做保留/替换二分审核；teaser 图注只述现象不载数值。
+
+实例与改前改后对照见 `Techniques/Introduction 句子纪律与直觉溯源(ELF论文修订实录).md`；skill 侧同步于 `claude-skill/neurips-write/references/sentence_discipline.md`。
