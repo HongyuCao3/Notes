@@ -90,3 +90,62 @@ $$
 > A phenomenon without mismatch is *descriptive* (no need to fix).  
 > A mismatch without phenomenon is *arbitrary* (no grounding).  
 > Their intersection defines *meaningful research*.
+---
+
+## 🪜 7. Motivation Strength Ladder & Vocabulary Calibration
+
+Not every motivation is a mismatch. Motivation words assert different strengths and carry different proof obligations — **wording must match the evidence tier** (same principle as claim calibration, applied to the introduction).
+
+| Tier | Wording family | Asserts | Proof obligation | Attacked by |
+|---|---|---|---|---|
+| 1 · Gap | "underexplored, rarely examined" | Nobody has done X | Literature coverage | One prior paper that did X |
+| 2 · Measured deficiency | "existing methods degrade on ..." | A measured phenomenon | Reproducible measurement | Challenging the setup |
+| 3 · No-gain cost | "X buys nothing for task T" | X feasible but useless for T | "Removing X does not hurt" evidence | Showing X helps T |
+| 4 · Mismatch | "incompatible, by construction cannot" | Structural conflict of two formal objects | Name both objects + conflict relation; pre-check counterexamples | A single counterexample |
+
+**Downgrade rule:** a literature counterexample to a tier-4 claim (X solved T somewhere) forces the claim down to tier 3. Award-paper evidence: strict mismatch wording is rare and always fully paid for (e.g., irregular-sampling data vs regular-sampling assumption in causal discovery); gap wording won a best paper when backed by execution scale (gating "rarely examined" + 30-variant systematic study).
+
+---
+
+## 🔗 8. Motivation Tier ↔ Contribution Type Pairing
+
+Each motivation tier logically promises a contribution type. Check both directions before writing P4:
+
+| Motivation tier | Promised contribution |
+|---|---|
+| Gap | Systematic study / dataset / taxonomy (a map, not a point) |
+| Measured deficiency | Mechanism fix (auxiliary task, module repair) |
+| No-gain cost | Removal / simplification (fewer steps, fewer parts) |
+| Mismatch | Reformulation / re-representation / relaxed assumption (reframing) |
+
+**Mismatch ⇄ reframing contract (bidirectional):** a mismatch motivation licenses — and demands — a construction-level contribution; a reframing contribution without a mismatch motivation reads as arbitrary ("why change the view?"). See `Techniques/Reframing Simple Methods as Approximations of a Higher-Level Idea.md`: that note covers the contribution side; this ladder supplies the motivation side it presupposes.
+
+---
+
+## 🧰 9. Five Ways to Strengthen a Gap-only Motivation
+
+A gap is an existence statement; "nobody did X" does not imply "X is worth doing." Strengthen it by answering *why the gap exists* or *what it costs* — never by inflating it into a mismatch:
+
+1. **Prevalence–scrutiny asymmetry** — "widely used, rarely examined": a legitimate second-order mismatch between a technique's usage scale and its scrutiny density. Cheapest honest upgrade.
+2. **Masked-belief attribution** — the gap exists because the community assumed the answer ("everyone believes RLVR adds capability — untested"). Upgrades to belief-questioning.
+3. **Timing attribution** — the gap exists because enabling conditions (models, data, compute) appeared only recently. Neutralizes "if it matters, why hasn't anyone done it?"
+4. **Pilot measurement** — spend a small experiment quantifying the gap's cost (gap → tier 2). The most effective general move: the blank space does not carry weight, the measurement does.
+5. **Execution scale** — accept the gap as a gap and let contribution scale persuade (exhaustive study, public dataset, taxonomy). The paper type shifts from discovery to map.
+
+---
+
+## 📍 10. Application Anchors: Phenomenon Source, Not Vision
+
+Award-paper pattern: applications motivate by supplying **measured phenomena** (usage logs, deployment failures), not by declaring needs. "Domain D needs capability X" is unfalsifiable and demands application-level evidence the paper usually cannot pay; "logs from D show users actually do Y, and evaluations only test Z" is a measurement. Rule: the application appears in sentence 1 as an anchor, but the argumentative weight rests on a phenomenon observed *in* that application. Vision-style derivations ("this application requires these three capabilities") belong in talks and decks, not in the introduction's load-bearing chain.
+
+---
+
+## 🗂 11. Award-paper Usage Index (motivation openers, for pattern reference)
+
+- Gap + execution scale: Gated Attention (NeurIPS 25 best) — "widely utilized, rarely examines".
+- Gap + pilot measurement: LLMs Get Lost in Multi-Turn (ICLR 26 outstanding) — underexplored + measured degradation.
+- Belief questioning: Does RL Really Incentivize Reasoning (NeurIPS 25 runner-up).
+- Measured deficiency → fix: ReconVLA (AAAI 26 outstanding) — observed attention dispersal → reconstruction auxiliary.
+- Strict mismatch → reformulation: CaDyT (AAAI 26 outstanding) — irregular sampling vs regular-sampling assumption.
+- Phenomenon + societal cost: Artificial Hivemind (NeurIPS 25 best) — measured homogenization + missing evaluation resource.
+- Cross-field contrast (paradigm analogy): 1000-Layer Networks for RL (NeurIPS 25 best) — analogy opener, immediately cashed into a measurable puzzle; analogy alone is a conjecture, not evidence.

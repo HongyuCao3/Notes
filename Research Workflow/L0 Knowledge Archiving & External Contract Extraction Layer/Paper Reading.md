@@ -46,7 +46,22 @@
 
 ---
 
-## I — Insight *(why should the claim be true?)*
+## 🧩 Assumption Decomposition *(what must the claim presuppose — read before the Insight)*
+
+> Surface the premises the claim rests on **before** accepting the proposed mechanism, so an unsound premise is caught before it contaminates the Insight. Full validity judgment is deferred to the post-Experiments Evaluation section; here only list and give a preliminary realism flag.
+
+- **Stated premises** *(extracted from claim, gap, and objective)*:
+- **Candidate implicit premises** *(unstated but required by the argument)* — probe: data-generating premises (independent and identically distributed data, no distribution shift), causal-structure correctness, metric–objective alignment, fair baseline implementation, oracle access:
+
+| Premise | Stated / Implicit | Preliminary realism | Boundary it sets on the claim |
+|---|---|---|---|
+| | ☐ Stated ☐ Implicit | ☐ Plausible ☐ Doubtful | |
+
+- **Premise the Insight must respect**: *(the one the mechanism cannot contradict)*
+
+---
+
+## I — Insight *(why should the claim be true — and is it consistent with the premises above?)*
 
 - **Mechanism**: *(1 sentence — core causal intuition)*
 - **Non-obvious because**: *(what prior work missed, ≤ 1 sentence)*
@@ -99,6 +114,33 @@ $$\min_\theta \mathcal{L}(f_\theta(x), y)$$
 - Central claim directly tested? ☐ Yes ☐ No
 - Support type: ☐ Empirical ☐ Theoretical ☐ Mixed
 - **Weakest link if challenged**: *(1 sentence)*
+
+---
+
+## 🧩 Assumption Evaluation & Verdict *(does the claim's logical foundation hold?)*
+
+> Completes the decomposition recorded before the Insight section. With method and experiments now read, finalize each assumption's validity. This evaluates whether assumptions are sound, not only whether they were tested.
+
+### Stated Assumptions *(written explicitly by the authors)*
+
+| Assumption | Realistic in target setting? | Consistent with other claims? | Violated when? | Claim degradation if violated |
+|---|---|---|---|---|
+| | ☐ Yes ☐ Partly ☐ No | ☐ Yes ☐ No | | |
+
+### Implicit Assumptions *(unstated premises the claim silently depends on)*
+
+> Carry over candidates flagged before Insight, then add premises that surfaced while reading the method. Common locations: data-generating premises (independent and identically distributed data, no distribution shift), causal-structure correctness, metric–objective alignment, fair baseline implementation, oracle access (ground-truth labels, perfect tuning), and scale or compute conditions.
+
+| Implicit Assumption | How I surfaced it | Realistic in target setting? | Claim degradation if violated |
+|---|---|---|---|
+| | | ☐ Yes ☐ Partly ☐ No | |
+
+### Logical Verdict
+
+- **Most load-bearing assumption** *(claim collapses without it)*:
+- **Least defensible assumption** *(weakest on realism or consistency)*:
+- **Support status of the load-bearing assumption**: ☐ Proven ☐ Empirically supported ☐ Asserted only ☐ Contradicted by evidence
+- **Net judgment**: ☐ Logically sound ☐ Conditionally sound *(state condition)* ☐ Unsound — *(1 sentence reason)*
 
 ---
 
