@@ -1,4 +1,4 @@
-# Functional Analysis for ML — Index
+# Functional Analysis for Machine Learning — Index
 
 > Notes for the functional analysis lecture series (slides in Chinese, notes in English).
 > Slides & syllabus: `E:\functional analysis learning`.
