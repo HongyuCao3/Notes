@@ -1,7 +1,7 @@
 # Normed Spaces and Equivalence of Norms
 
 > Scope: norm axioms, unit balls, norms on function spaces, and when two norms are interchangeable. Source: functional analysis lecture L2.
-> Companion notes: [[Metric Spaces]], [[Metric vs Norm]], [[Induced Structures]].
+> Companion notes: [[Metric Spaces]], [[Metric vs Norm]], [[Induced Structures]], [[Dimension of a Vector Space]].
 > Completeness / Banach spaces: next lecture, not covered here.
 
 ---
@@ -99,6 +99,8 @@ Consequence: under equivalence you never have to say which norm you meant. Witho
 ---
 
 ## 8. Finite Dimension: All Norms Are Equivalent
+
+*What "finite-dimensional" means and how to check it: [[Dimension of a Vector Space]].*
 
 **Theorem.** On a finite-dimensional real vector space, any two norms are equivalent.
 
