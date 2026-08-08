@@ -55,7 +55,7 @@ L0 → L1 → L2
 
 1. Notation Table (≤20 words per entry, no prose after this section)
 2. Symbol Sets & Domains
-3. Problem Definition — triple $(\mathcal{X}, \mathcal{Y}, \mathcal{P})$
+3. Problem Definition — data triple $(\mathcal{X}, \mathcal{Y}, \mathcal{P})$
 4. Objective Definition — independently of solver
 5. Constraint Set
 6. Solver Definition — $S_\theta \approx f^*$, replaceable without redefining the problem
@@ -63,7 +63,7 @@ L0 → L1 → L2
 8. Evaluation Functional Mapping
 9. Version Metadata
 
-**Structural principle:** Problem $(\mathcal{X}, \mathcal{Y}, \mathcal{P}, \mathcal{L}, \mathcal{F})$ and solver $S_\theta$ must remain separable.
+**Structural principle:** Problem $(\mathcal{X}, \mathcal{Y}, \mathcal{P}, \mathcal{L}, \mathcal{F})$ — the §3 data triple extended with the objective $\mathcal{L}$ (§4) and the admissible function class $\mathcal{F}$ — and solver $S_\theta$ must remain separable.
 
 ---
 
