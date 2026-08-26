@@ -96,23 +96,31 @@ $$\min_\theta \mathcal{L}(f_\theta(x), y)$$
 
 ---
 
-## 🔬 Experiments *(do the results justify the claim?)*
+## 🔬 Experiments *(one sentence per experiment — compress, don't transcribe)*
 
-| Evidence | Claim Part Supported | Strength |
+> Fill from figures/tables first, prose second. Guide: [[Experiment Reading Protocol]].
+> Sentence grammar:
+> **[Exp] varies [IV] and measures [DV]; result [direction/magnitude]; supports [sub-claim] as [Verified / Indirect / Untested / Needs-extra]; alternative not ruled out: [X].**
+
+| # | Exp (Fig/Table) | Compressed sentence |
 |---|---|---|
-| Main results | Core claim | Strong / Medium / Weak |
-| Ablation | Causal mechanism | |
-| Theory | Boundary condition | |
+| 1 | | |
+| 2 | | |
+| 3 | | |
 
+*(Add rows as needed. Experiments unrelated to my question: fill IV/DV only, mark evidence as "not read closely".)*
+
+- **Evidence tally**: Central claim decomposes into ___ sub-claims → ___ Verified · ___ Indirect · ___ Untested · ___ Needs-extra
 - **Claim weakens when**:
-- **Untested assumption**:
+- **Strongest untested sub-claim** *(the gap worth remembering)*:
 
 ---
 
 ## 🔍 Claim–Evidence Check
 
-- Central claim directly tested? ☐ Yes ☐ No
+- Central claim directly tested? ☐ Yes ☐ No ☐ Only sub-claims
 - Support type: ☐ Empirical ☐ Theoretical ☐ Mixed
+- Fairness flag *(pick any that apply)*: ☐ Baseline weak ☐ Metric ≠ claim ☐ Ablation changes >1 factor ☐ Single seed / no CI ☐ Best-of-N reported
 - **Weakest link if challenged**: *(1 sentence)*
 
 ---

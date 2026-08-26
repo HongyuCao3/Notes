@@ -37,7 +37,7 @@ L0 → L1 → L2
 
 ## Layer Summaries
 
-**L0** — Extract and archive: what prior work implemented, how their systems were structured, what their explicit and implicit contracts were. No design, no synthesis. Outputs: Zotero knowledge base + external contract documents (`external_contract_<name>.md`).
+**L0** — Extract and archive: what prior work implemented, how their systems were structured, what their explicit and implicit contracts were. No design, no synthesis. Outputs: Zotero knowledge base (paper notes follow [[Paper Reading]]) + external contract documents (`external_contract_<name>.md`).
 
 **L1** — Formalize the problem symbolically. Produce `formal_spec_vX.qmd` with: notation table, symbol sets, problem definition, objective, constraint set, solver definition, interface signatures, evaluation mapping. No motivation, no narrative — symbols only.
 
