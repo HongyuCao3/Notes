@@ -58,6 +58,16 @@ Treat both as **mandatory gates** before scaling experiments, not as post-hoc ro
 
 ---
 
+## Heuristic 4 — Patch-Size Probe (Host-Graft Mode)
+
+When the candidate mechanism is being grafted into an existing host repository, ask whether a crude version of it can be expressed as a patch of roughly **100 lines confined to a few files**.
+
+If it cannot, the host's target feature is diffuse rather than modular. Pushing through means refactoring the host, which transfers responsibility for its internals onto you and destroys the reuse guarantee that motivated the host choice in the first place. **Change host rather than force the patch.**
+
+Like H1, this is a go/no-go filter, not a quality measurement. It is stated in full, alongside the host reproduction and prior-art gates, in [../Utils/host_graft_mode.md](../Utils/host_graft_mode.md).
+
+---
+
 ## Where This Sits in L3
 
 | Step | File | Purpose |

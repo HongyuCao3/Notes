@@ -10,6 +10,28 @@ Research projects fail from **uncontrolled coupling**: a method change silently 
 
 ---
 
+## Project Modes
+
+The layer structure is mode-independent; the engineering standards inside each layer are not. Two archetypes are supported.
+
+| Mode | Description | Status |
+|------|-------------|--------|
+| **Host-Graft** | Adopt an open-source work **B** as host (reusing its data loading, metrics, baselines, training loop) and graft in an insight from a newer work **A** to improve one feature of B. The scientific object is the diff. | **Default** |
+| **From-Scratch** | Build the method, harness, and comparisons from the formal spec outward. | Requires a recorded reason |
+
+Both modes are legitimate; the asymmetry is in the burden of proof. Leave the default only when one of these holds, and record which:
+
+1. No open-source repository instantiates the problem formulation.
+2. Every candidate host fails to reproduce its own reported numbers.
+3. The delta's blast radius has grown until evaluation, data, and baselines must all be replaced — the host provides no leverage.
+4. The intended graft already exists with no remaining headroom.
+
+Host-Graft is preferred for reasons that are epistemic before they are economic: living inside a maintained repository keeps setting, metric semantics, and defaults aligned with the community rather than growing a private evaluation, and it surfaces prior-art collisions while they are still cheap to act on. It also enforces *symmetric care* — a hand-reimplemented baseline loses the original's undocumented tricks while your own method accumulates incidental advantages, and the two errors compound into a gain that does not exist.
+
+Full protocol, host selection rubric, and the four gates: [Utils/host_graft_mode.md](Utils/host_graft_mode.md).
+
+---
+
 ## Layer Structure
 
 ```
@@ -37,7 +59,7 @@ L0 → L1 → L2
 
 ## Layer Summaries
 
-**L0** — Extract and archive: what prior work implemented, how their systems were structured, what their explicit and implicit contracts were. No design, no synthesis. Outputs: Zotero knowledge base (paper notes follow [[Paper Reading]]) + external contract documents (`external_contract_<name>.md`).
+**L0** — Extract and archive: what prior work implemented, how their systems were structured, what their explicit and implicit contracts were. No design, no synthesis. Outputs: Zotero knowledge base (paper notes follow [[Paper Reading]]) + external contract documents (`external_contract_<name>.md`). For reused repositories the extraction targets the code, not only the paper — see [Repo Contract Extraction](L0%20Knowledge%20Archiving%20%26%20External%20Contract%20Extraction%20Layer/Repo%20Contract%20Extraction.md).
 
 **L1** — Formalize the problem symbolically. Produce `formal_spec_vX.qmd` with: notation table, symbol sets, problem definition, objective, constraint set, solver definition, interface signatures, evaluation mapping. No motivation, no narrative — symbols only.
 

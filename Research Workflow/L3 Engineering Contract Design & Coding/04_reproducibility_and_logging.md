@@ -26,6 +26,9 @@ Every canonical run must record:
 | Data | dataset version or identifier, split definition or seed, preprocessing pipeline version |
 | Environment | random seeds, hardware type (CPU/GPU), relevant library versions |
 | Outcomes | all reported metrics, checkpoints (when applicable), logs needed to regenerate figures |
+| Inherited code | host repository and **pinned upstream commit**; the delta as a reviewable patch or branch diff against that commit (Host-Graft mode) |
+| Baseline provenance | for every reported baseline number: its provenance rank (see [02_baseline_risk_control.md](02_baseline_risk_control.md)), the source repo/paper, and — for rank 4 — the validation-gate gap |
+| Effort symmetry | any tuning, schedule, or preprocessing advantage applied to one method and not the others, tagged `unmatched` with a reason |
 
 Omission of any field weakens reproducibility.
 

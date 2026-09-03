@@ -61,6 +61,42 @@ Exclusion must be documented and reflected in claim wording. Silence reads as ov
 
 ---
 
+## Implementation Provenance
+
+**Which** baselines are mandatory and **where their implementation comes from** are orthogonal decisions. Everything above governs the first. This section governs the second, and it applies in every project mode.
+
+A baseline number is only as trustworthy as its source. Rank sources, and record the rank used for every reported number:
+
+| Rank | Source | Risk |
+|------|--------|------|
+| 1 | Author-released code, at a pinned commit, run in your setting | Low |
+| 2 | Numbers as reported in the original paper — **only** when the setting matches exactly | Low, but frequently misapplied |
+| 3 | A widely used third-party implementation or standard evaluation harness | Medium; cite which one |
+| 4 | Your own reimplementation from the paper text | **High — not usable by default** |
+
+### Why rank 4 is presumed invalid
+
+A reimplementation built from prose loses whatever the authors did not write down, and the omissions are invisible to you: every individual decision looked reasonable at the time. Meanwhile your own method receives sustained attention. Both errors bias the comparison in the same direction, producing a gain that does not exist. Effort asymmetry, not malice, is the mechanism.
+
+### Reimplementation Validation Gate
+
+A rank-4 baseline becomes usable only after this gate:
+
+1. Run your reimplementation **in the original paper's own setting**, not yours.
+2. Compare against the number that paper reports.
+3. Record the absolute and relative gap.
+4. Only a gap that is small **and explained** licenses transferring the implementation into your setting.
+
+If the gate cannot be passed, the options are, in order of preference: find a rank-1/2/3 source instead; report the baseline with its provenance and gap stated explicitly; or restrict the claim's scope. Reporting a silently weak baseline is not among them.
+
+### Practical rule
+
+Prefer reading source code over reading method descriptions when the two are both available. The paper tells you what the authors meant; the repository tells you what produced their numbers. Where they disagree, the numbers came from the code.
+
+Under Host-Graft mode this ranking also becomes a **host selection criterion** — see [../Utils/host_graft_mode.md](../Utils/host_graft_mode.md). Note the ordering constraint there: the mandatory baseline list is frozen *before* a host is chosen, so that implementation availability shapes the choice of host rather than the scope of the claim.
+
+---
+
 ## Interaction with Claims
 
 Strong claims demand stronger baselines. If a baseline weakens a claim, the correct response is to **refine the claim**, not remove the baseline.
@@ -75,3 +111,6 @@ Baseline planning must happen **before** large-scale experimentation. Late disco
 - Ignoring conceptually adjacent work
 - Overfitting baseline choice to expected outcomes
 - Treating reviewer feedback as the first baseline audit
+- Reimplementing a baseline from paper text without validating it against that paper's own reported numbers
+- Reporting a baseline number without recording which provenance rank it came from
+- Letting the availability of implementations decide *which* baselines are mandatory, rather than *how* they are obtained

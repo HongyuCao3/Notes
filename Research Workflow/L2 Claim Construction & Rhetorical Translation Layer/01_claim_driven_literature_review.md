@@ -77,6 +77,21 @@ Finding counter-evidence early is a success, not a failure.
 
 ---
 
+**Step 4: Search by artifact, not only by claim.**
+
+Papers are not the only place prior work lives. An idea can be fully implemented and public without ever being written up — in which case a claim-level search will not find it, and you discover the collision at submission.
+
+Search the code ecosystem for the same implication:
+
+- issues, pull requests, and public forks of the repository you intend to build on
+- the citing list of the paper whose insight you intend to use, filtered to your task
+- recent arXiv listings in the target area, including unreviewed preprints
+- the repository's own release notes and its authors' follow-up work
+
+This matters most in Host-Graft mode, where it is a formal gate — see [../Utils/host_graft_mode.md](../Utils/host_graft_mode.md) — but the habit applies to any project with an open-source neighbourhood.
+
+---
+
 ## What to Record
 
 For each claim, document via the claim template:

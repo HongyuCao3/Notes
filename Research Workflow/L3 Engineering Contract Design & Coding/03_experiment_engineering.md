@@ -103,6 +103,18 @@ Ablations without hypotheses add noise, not insight.
 
 Every degree of freedom must be justified, documented, and when possible shared across methods.
 
+### Symmetric Care
+
+Effort is itself a degree of freedom, and the least visible one. Any change applied to your method but not to the baselines — extra tuning rounds, a longer schedule, a better initialization, an additional cleaning step, a larger search range — must be resolved in exactly one of three ways:
+
+1. **Revert it**, or
+2. **Apply it to the baselines as well**, or
+3. **Log it explicitly as `unmatched`**, with the reason and the expected direction of the resulting bias.
+
+Silence is not an option. Unmatched effort produces gains that survive every sanity check because each individual decision was locally reasonable; only the ledger catches it.
+
+This is the operational counterpart of the provenance ranking in [02_baseline_risk_control.md](02_baseline_risk_control.md): provenance controls how good the baseline *implementation* is, symmetry controls how much attention it *receives*.
+
 ---
 
 ## Failure-Aware Experimentation
