@@ -8,6 +8,7 @@
 ## Topic notes
 
 - [[Four Fundamental Subspaces and Rank]] — column/null/row/left-null spaces, rank–nullity, orthogonal complements, solvability of $Ax=b$, notation interfaces LA/stats/DL (M1)
+- [[Orthogonal Projection and Least Squares]] — normal equations, projector $P$ and $I-P$, invertibility & PSD-ness of $A^{\mathsf T}A$, $P=QQ^{\mathsf T}$ and QR, rank-deficient case, regression interface (M2)
 
 ## Course map (~20 lectures)
 
@@ -22,7 +23,8 @@
 ## Progress
 
 - M1 four fundamental subspaces & rank — slides done, notes done
-- M2 orthogonal projection & least squares — next
+- M2 orthogonal projection & least squares — slides done, notes done
+- M3 eigendecomposition & diagonalisability — next
 
 ## Open threads
 

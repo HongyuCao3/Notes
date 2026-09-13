@@ -26,6 +26,8 @@ Parked until the 19 lectures are done; each already has its prerequisites in pla
 
 - [[Representation Similarity Measures]] — CKA, CCA/SVCCA and the functional alternatives. Both mainstream families turn out to be L5 material one level up: CKA is cosine similarity between Gram matrices under the Frobenius inner product, CCA is the cosines of principal angles between subspaces. Only *principal angles* are genuinely new.
 
+- [[Probability Simplex]] — in `0_fundations`; the finite-dimensional case of $\mathcal{P}(X)$ (L14). Compact convex polytope, softmax as its chart, and the choice between KL / Hellinger–Fisher–Rao / Wasserstein. Written early because discrete diffusion needs it; the infinite-dimensional statements are flagged there as not yet proved.
+
 ## Research opportunities (等待调研)
 
 In `Research Opportunities/` — observations from this course that may be worth pursuing, none verified.
