@@ -172,6 +172,8 @@ A paper reporting only the gain is a tuning report. A paper establishing *P* and
 | **L3** | The engineering contract is inherited plus a **delta contract**; baseline provenance discipline applies |
 | **L4** | Comparisons are anchored on B's reported numbers at the pinned commit; every result records host commit + patch |
 
+Once G2 passes and the delta runs, the host's *remaining* failures are the cheapest available source of a next contribution — the reproduction has already paid for the per-case outputs needed to analyze them. Process them through [../L4 Experimental Execution & Evidence Layer/Bad Case Analysis Protocol.md](../L4%20Experimental%20Execution%20%26%20Evidence%20Layer/Bad%20Case%20Analysis%20Protocol.md). Note the ordering: that protocol's entry gate *is* G2, so bad case analysis is never a substitute for reproducing the host.
+
 ---
 
 ## Common Failure Modes

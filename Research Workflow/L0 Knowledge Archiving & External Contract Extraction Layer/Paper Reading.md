@@ -1,5 +1,59 @@
 # Paper Reading Notes (Claim-Oriented)
 
+---
+
+## Note Tier — decide before filling anything
+
+Most papers do not deserve this template. Filling it for every paper is what makes people stop taking notes altogether, and an abandoned protocol records nothing.
+
+Default to the light tier. Escalate only on the conditions below.
+
+| Tier | Content | Storage |
+|---|---|---|
+| **T1 — One-line** | Title + one sentence | Two lines in a running list |
+| **T2 — Full** | Everything below this section | One file per paper |
+
+### T1 sentence grammar
+
+> **[Title] — [does what] to fix [limitation of what], shown by [evidence type].**
+
+One sentence, no `and`. If the paper genuinely has two contributions, it is a T2 candidate.
+
+### Escalation rule
+
+Tier follows the paper's structural role, as classified in [Literature Review Organization Protocol](Literature%20Review%20Organization%20Protocol.md):
+
+| Layer | Tier | Reason |
+|---|---|---|
+| **L0** — Direct baselines | T2 | Appears in the results table; you will be asked to differentiate |
+| **L2.5** — Mechanism / theory overlap | T2 | Supports or threatens your mechanism; rigor is judged here |
+| **L1 / L2 / L3 / L4** | T1 | Cited, not defended |
+
+Escalate a T1 paper on contact with either trigger:
+
+- it becomes a direct comparison, or
+- you need to cite a *specific claim* from it rather than its existence.
+
+Escalation is cheap; the one-line note already contains the delta, so the full template starts from a known claim rather than a blank page.
+
+### Why one line is usually enough
+
+Within a single line of work — the default entry mode in [Literature Selection Strategy](Literature%20Selection%20Strategy.md) — each paper is a response to the previous one. The delta per paper is small by construction, because that is what makes the chain publishable as separate papers. A whole section of prose to capture one delta is over-storage, and it hides the delta rather than exposing it.
+
+### The diagnostic signal
+
+> **If the one sentence will not come out, the paper is not complex — a prerequisite is missing.**
+
+This is the useful half of the rule. A stuck sentence is a locatable gap, not a vague feeling of difficulty.
+
+When it happens, do not push through the paper. Identify the concept blocking the sentence, go write or read it in `Technical Notes/`, then come back and write the line. Reading a paper on top of a missing prerequisite produces a note that records vocabulary instead of a claim — and that note will not be re-readable in three months.
+
+Record the gap either way: the concept you had to go learn is more reusable than the paper that exposed it.
+
+> Rare exception: a paper that genuinely introduces two independent contributions. Treat suspected exceptions as prerequisite gaps first — that is the far more common cause.
+
+---
+
 ## Paper Information
 - **Title**:
 - **Authors**:

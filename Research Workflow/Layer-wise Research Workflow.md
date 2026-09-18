@@ -48,18 +48,22 @@ Dependency graph:
 L0 → L1 → L2
        ↓
        L3 → L4
+       ↑          ┆
+       └┄┄┄┄┄┄┄┄┄┄┘
+        controlled backflow
 ```
 
 **Rules:**
 - No horizontal cross-layer mutation
 - Upstream changes require explicit rollback of all downstream layers
 - Each layer produces versioned artifacts
+- Exactly one upward edge is sanctioned: L4 → L1, carrying a *candidate problem statement* derived from analyzed failures. It enters L1 as a new spec version and triggers the standard rollback of dependents; it never edits a frozen artifact. Protocol: [Bad Case Analysis Protocol](L4%20Experimental%20Execution%20%26%20Evidence%20Layer/Bad%20Case%20Analysis%20Protocol.md).
 
 ---
 
 ## Layer Summaries
 
-**L0** — Extract and archive: what prior work implemented, how their systems were structured, what their explicit and implicit contracts were. No design, no synthesis. Outputs: Zotero knowledge base (paper notes follow [[Paper Reading]]) + external contract documents (`external_contract_<name>.md`). For reused repositories the extraction targets the code, not only the paper — see [Repo Contract Extraction](L0%20Knowledge%20Archiving%20%26%20External%20Contract%20Extraction%20Layer/Repo%20Contract%20Extraction.md).
+**L0** — Extract and archive: what prior work implemented, how their systems were structured, what their explicit and implicit contracts were. No design, no synthesis. Outputs: Zotero knowledge base (paper notes follow [[Paper Reading]]) + external contract documents (`external_contract_<name>.md`). For reused repositories the extraction targets the code, not only the paper — see [Repo Contract Extraction](L0%20Knowledge%20Archiving%20%26%20External%20Contract%20Extraction%20Layer/Repo%20Contract%20Extraction.md). Which literature enters this layer at all is itself a recorded decision — see [Literature Selection Strategy](L0%20Knowledge%20Archiving%20%26%20External%20Contract%20Extraction%20Layer/Literature%20Selection%20Strategy.md).
 
 **L1** — Formalize the problem symbolically. Produce `formal_spec_vX.qmd` with: notation table, symbol sets, problem definition, objective, constraint set, solver definition, interface signatures, evaluation mapping. No motivation, no narrative — symbols only.
 
@@ -68,6 +72,8 @@ L0 → L1 → L2
 **L3** — Translate the formal spec into an executable engineering protocol: data schema, module APIs, data flow, logging schema, evaluation interface. Independent of L2. Outputs: `contract_vX.qmd`.
 
 **L4** — Implement, run, and log experiments against the L3 contract and L2 claim-evidence matrix. Diagnose failures by layer: engineering issue → L3, conceptual issue → L1, overclaiming → L2.
+
+Failure diagnosis above is a *correction* channel — it restores the intended state. A second, separate channel treats analyzed failures as *generative*: once defects and variance are eliminated, a surviving failure cluster identifies a premise the method silently requires, which is a candidate problem statement rather than a bug. Run correction first; the two must not be conflated. See [Bad Case Analysis Protocol](L4%20Experimental%20Execution%20%26%20Evidence%20Layer/Bad%20Case%20Analysis%20Protocol.md).
 
 ---
 
@@ -140,9 +146,11 @@ Each transformation must pass through its appropriate interface.
 
 ```
 L0: Exploration → L1: Formalization → L2: Argument Construction → L3: System Design → L4: Validation
+                     ↑                                                                      ┆
+                     └┄┄┄ candidate problem statement (bad case analysis) ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┘
 ```
 
-Transitions are directional unless rollback is triggered.
+Transitions are directional unless rollback is triggered, or the L4 → L1 backflow above is taken.
 
 ---
 
