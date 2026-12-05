@@ -2,7 +2,7 @@
 
 > **Status: 等待调研 / awaiting investigation.** The framing is a direct reading of the projection theorem; whether it buys anything is exactly what needs checking. §4 is the part I believe is genuinely underused.
 > Opened 2026-08-08, out of the L5 discussion on what squared-$L^2$ objectives optimise.
-> Related: [[The Projection Theorem]], [[Banach Spaces and Completeness]] §9, [[Cosine Similarity as a Latent-Space Metric]].
+> Related: [The Projection Theorem](../Technical%20Notes/Machine%20Learning/0_fundations/Functional%20Analysis/The%20Projection%20Theorem.md), [Banach Spaces and Completeness](../Technical%20Notes/Machine%20Learning/0_fundations/Functional%20Analysis/Banach%20Spaces%20and%20Completeness.md) §9, [Cosine Similarity as a Latent-Space Metric](Cosine%20Similarity%20as%20a%20Latent-Space%20Metric.md).
 
 ---
 
@@ -12,7 +12,7 @@ Treat a network as an element of $L^2(p)$, $p$ the input distribution, with $\la
 
 $$\mathcal L=\mathbb{E}_{x\sim p}\big\lVert f_T(x)-f_S(x)\big\rVert^2=\lVert f_T-f_S\rVert^2_{L^2(p)}$$
 
-is **literally** the best-approximation problem of [[The Projection Theorem]]: minimise the distance from a fixed point $f_T$ to a set $\mathcal F_S$ (the student's function class).
+is **literally** the best-approximation problem of [The Projection Theorem](../Technical%20Notes/Machine%20Learning/0_fundations/Functional%20Analysis/The%20Projection%20Theorem.md): minimise the distance from a fixed point $f_T$ to a set $\mathcal F_S$ (the student's function class).
 
 So distillation *is* a projection problem — the question is whether the theorem's hypotheses hold.
 
@@ -26,7 +26,7 @@ The theorem needs $\mathcal F_S$ **non-empty, closed and convex** in a complete 
 |---|---|
 | non-empty | ✅ |
 | **convex** | ❌ — the average of two networks of the same architecture is generally **not** realisable by that architecture |
-| **closed** | ❌ — Petersen–Raslan–Voigtlaender: fixed-architecture network classes are generally **not closed** in $L^p$ ([[Banach Spaces and Completeness]] §9) |
+| **closed** | ❌ — Petersen–Raslan–Voigtlaender: fixed-architecture network classes are generally **not closed** in $L^p$ ([Banach Spaces and Completeness](../Technical%20Notes/Machine%20Learning/0_fundations/Functional%20Analysis/Banach%20Spaces%20and%20Completeness.md) §9) |
 | ambient complete | ✅ ($L^2$ is Hilbert) |
 
 **Both** of the two hypotheses that concern the target set fail. So the projection theorem gives **nothing** here — no existence, no uniqueness, no orthogonality characterisation. Distillation is an approximate projection onto a set that is neither convex nor closed.
@@ -62,7 +62,7 @@ So there are **two parallel projection theories** in play — the Hilbert one (M
 - [ ] Verify the claimed high-temperature limit "KL distillation → MSE on logits" as a precise statement about the two projections, not just the two gradients.
 - [ ] Is the **generalised Pythagorean theorem** for the KL case ever used in the distillation literature? If not, is it because it is vacuous here (the student set is not convex, same as §2) or because nobody looked?
 - [ ] Convexified reference: compute the exact $L^2$ projection of a teacher onto (a) the span of the student's penultimate features, (b) an RKHS ball, and compare with the trained student. How much of the gap is optimisation and how much is the non-convexity of $\mathcal F_S$?
-- [ ] Does the distillation loss work as a **functional similarity measure** (see [[Representation Similarity Measures]])? It is an $L^2$ or KL distance between outputs, which is exactly the functional family — but it is asymmetric and unnormalised. Is there a normalised version, i.e. a "cosine similarity between two networks as functions"?
+- [ ] Does the distillation loss work as a **functional similarity measure** (see [Representation Similarity Measures](../Technical%20Notes/Machine%20Learning/0_fundations/Functional%20Analysis/Representation%20Similarity%20Measures.md))? It is an $L^2$ or KL distance between outputs, which is exactly the functional family — but it is asymmetric and unnormalised. Is there a normalised version, i.e. a "cosine similarity between two networks as functions"?
 - [ ] **Diffusion-specific**: consistency models and progressive distillation distil a *trajectory*, not a single function. What is the right space, and is there still a projection reading?
 
 ---

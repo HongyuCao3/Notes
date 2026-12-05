@@ -45,12 +45,12 @@ flowchart TB
 
 ## 使用流程
 
-1. **选 mode**。按最终交付物选：Paper、Research Line、Tool、Theory 或 Packaging（见 [[03 Modes]]）
-2. **找证据，打粗分**。用 [[01 Scoring Card]] 里的判断抓手，每个维度给出 0、1、2，写一句理由和置信度
+1. **选 mode**。按最终交付物选：Paper、Research Line、Tool、Theory 或 Packaging（见 [03 Modes](03%20Modes.md)）
+2. **找证据，打粗分**。用 [01 Scoring Card](01%20Scoring%20Card.md) 里的判断抓手，每个维度给出 0、1、2，写一句理由和置信度
 3. **过门槛**。任何一个硬性门槛不过就停下。这一步能提前消掉大部分犹豫
-4. **匹配原型**。对照 [[02 Archetypes]]，找出它最像哪一种，并检查该原型的失效条件是否成立
+4. **匹配原型**。对照 [02 Archetypes](02%20Archetypes.md)，找出它最像哪一种，并检查该原型的失效条件是否成立
 5. **写出输出**。主原型、主要失败模式、置信度、可证伪预测
-6. **记录并校准**。写进 [[05 Case Log]]；有结果后回来对照，按 [[04 Rules and Protocol]] 修订
+6. **记录并校准**。写进 [05 Case Log](05%20Case%20Log.md)；有结果后回来对照，按 [04 Rules and Protocol](04%20Rules%20and%20Protocol.md) 修订
 
 **卡住时怎么办。** 如果你在两个候选之间来回权衡，按顺序排查：先确认 mode 是否已定；再检查是否有一条证据被算进了两个维度；如果都不是，那就是真实的此消彼长，直接用 mode 里写好的门槛和「分数接近时看什么」来决定。
 
@@ -58,15 +58,15 @@ flowchart TB
 
 | 文件 | 内容 |
 | --- | --- |
-| [[00 Overview]] | 目标、设计原则、流程图、使用流程 |
-| [[01 Scoring Card]] | 五个维度的判断抓手与档位判据；附录为可选的定量参考 |
-| [[02 Archetypes]] | 7 个原型及其机制、失效条件、支持案例 |
-| [[03 Modes]] | 各任务的权重、门槛和重点提防的原型 |
-| [[04 Rules and Protocol]] | 无环规则、防过拟合规则、盲评规则、版本记录 |
-| [[05 Case Log]] | 评估记录（含直觉判断）、案例分析、待测清单 |
-| [[06 Quick Card]] | 临场用的四问快速决策树、三个随身技巧、原型叙事模板、直觉校准方法 |
+| [00 Overview](00%20Overview.md) | 目标、设计原则、流程图、使用流程 |
+| [01 Scoring Card](01%20Scoring%20Card.md) | 五个维度的判断抓手与档位判据；附录为可选的定量参考 |
+| [02 Archetypes](02%20Archetypes.md) | 7 个原型及其机制、失效条件、支持案例 |
+| [03 Modes](03%20Modes.md) | 各任务的权重、门槛和重点提防的原型 |
+| [04 Rules and Protocol](04%20Rules%20and%20Protocol.md) | 无环规则、防过拟合规则、盲评规则、版本记录 |
+| [05 Case Log](05%20Case%20Log.md) | 评估记录（含直觉判断）、案例分析、待测清单 |
+| [06 Quick Card](06%20Quick%20Card.md) | 临场用的四问快速决策树、三个随身技巧、原型叙事模板、直觉校准方法 |
 
-**分工**：完整框架由 AI 执行，负责准确；[[06 Quick Card]] 是它的压缩版，给自己临场用，负责快；其中的原型叙事模板用于对外说服。三者共用同一套机制。
+**分工**：完整框架由 AI 执行，负责准确；[06 Quick Card](06%20Quick%20Card.md) 是它的压缩版，给自己临场用，负责快；其中的原型叙事模板用于对外说服。三者共用同一套机制。
 
 链接建议：在 L0 的 `Literature Selection Strategy` 里链接五维评分卡和原型库；在 L2 `Claim Construction` 里链接 Modes 中的 Packaging 部分。
 

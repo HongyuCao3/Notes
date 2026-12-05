@@ -1,7 +1,7 @@
 # Four Fundamental Subspaces and Rank
 
 > Scope: column / null / row / left-null spaces, rank, rank–nullity, orthogonal complements, solvability of $Ax=b$. Source: matrix analysis lecture M1 (slides: `E:\Matrix Analysis Learning`).
-> Companion notes: [[Matrix Analysis for Machine Learning]] (index), [[Dimension of a Vector Space]] (span, independence, dimension), [[Orthogonal Projection and Least Squares]] (M2 — what to do when $Ax=b$ has no solution).
+> Companion notes: [Matrix Analysis for Machine Learning](Matrix%20Analysis%20for%20Machine%20Learning.md) (index), [Dimension of a Vector Space](../Functional%20Analysis/Dimension%20of%20a%20Vector%20Space.md) (span, independence, dimension), [Orthogonal Projection and Least Squares](Orthogonal%20Projection%20and%20Least%20Squares.md) (M2 — what to do when $Ax=b$ has no solution).
 > Style: formulas and conclusions only; intuition and worked pictures live in the M1 slides.
 
 ---
@@ -170,5 +170,5 @@ Cautions:
 
 ## Open threads
 
-- $x = x_{\text{row}}+x_{\text{null}}$ decomposition → projection matrices and least squares: [[Orthogonal Projection and Least Squares]] (M2).
+- $x = x_{\text{row}}+x_{\text{null}}$ decomposition → projection matrices and least squares: [Orthogonal Projection and Least Squares](Orthogonal%20Projection%20and%20Least%20Squares.md) (M2).
 - Bases above are not orthonormal; SVD (M8) provides orthonormal bases for all four subspaces simultaneously.

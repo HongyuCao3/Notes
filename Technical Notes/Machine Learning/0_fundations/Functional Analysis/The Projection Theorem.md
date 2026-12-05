@@ -1,7 +1,7 @@
 # The Projection Theorem
 
 > Scope: best approximation in a Hilbert space — existence and uniqueness of the nearest point, what each hypothesis does, the orthogonality characterisation for closed subspaces, and $H=M\oplus M^\perp$. Source: functional analysis lecture L5.
-> Companion notes: [[Inner Product and Hilbert Spaces]], [[Banach Spaces and Completeness]], [[Closed vs Complete]], [[Contraction Mappings and Fixed Points]].
+> Companion notes: [Inner Product and Hilbert Spaces](Inner%20Product%20and%20Hilbert%20Spaces.md), [Banach Spaces and Completeness](Banach%20Spaces%20and%20Completeness.md), [Closed vs Complete](../../2_concept_clarification/Closed%20vs%20Complete.md), [Contraction Mappings and Fixed Points](Contraction%20Mappings%20and%20Fixed%20Points.md).
 
 ---
 
@@ -43,7 +43,7 @@ Four hypotheses, and §7 shows each is doing real work: drop any one and somethi
 
 ## 3. Observation 1 — an infimum need not be attained
 
-$\{\lVert x-m\rVert:m\in M\}$ is a non-empty set of reals bounded below by $0$, so **$d$ exists as a number**. That is *not* the same as some $m$ realising it: on $M=(0,1)\subset\mathbb{R}$ with $x=2$ the distance $d=1$ is approached and never reached ([[Banach Spaces and Completeness]] §1).
+$\{\lVert x-m\rVert:m\in M\}$ is a non-empty set of reals bounded below by $0$, so **$d$ exists as a number**. That is *not* the same as some $m$ realising it: on $M=(0,1)\subset\mathbb{R}$ with $x=2$ the distance $d=1$ is approached and never reached ([Banach Spaces and Completeness](Banach%20Spaces%20and%20Completeness.md) §1).
 
 Therefore the proof cannot pick a minimiser. It must **build a sequence and then manufacture a limit** — the existence-ticket pattern again.
 
@@ -55,7 +55,7 @@ Convexity says $m,m'\in M\Rightarrow\tfrac12(m+m')\in M$. Combined with the defi
 
 $$\left\lVert x-\tfrac{y_n+y_m}{2}\right\rVert\ \ge\ d\qquad\text{for all }y_n,y_m\in M .$$
 
-That is convexity's entire contribution — it converts a membership statement into **an inequality that can be substituted into a formula**. Note that convexity is a *closure under an operation* condition (see [[Closed vs Complete]] §2), algebraic in nature, unlike closedness.
+That is convexity's entire contribution — it converts a membership statement into **an inequality that can be substituted into a formula**. Note that convexity is a *closure under an operation* condition (see [Closed vs Complete](../../2_concept_clarification/Closed%20vs%20Complete.md) §2), algebraic in nature, unlike closedness.
 
 ---
 
@@ -69,7 +69,7 @@ That is convexity's entire contribution — it converts a membership statement i
 | 4 | $m^\ast\in M$, and $\lVert x-m^\ast\rVert=\lim\lVert x-y_n\rVert=d$ | **closedness of $M$**; then continuity of the norm |
 | 5 | uniqueness: if $\lVert x-m_1\rVert=\lVert x-m_2\rVert=d$, the same identity gives $\lVert m_1-m_2\rVert^2\le2d^2+2d^2-4d^2=0$ | parallelogram law **again** + convexity |
 
-Two accounting facts, matching the pattern in [[Contraction Mappings and Fixed Points]] §4:
+Two accounting facts, matching the pattern in [Contraction Mappings and Fixed Points](Contraction%20Mappings%20and%20Fixed%20Points.md) §4:
 
 - **The parallelogram law is consumed twice** — row 2 (Cauchy) and row 5 (uniqueness). Without noticing this, uniqueness looks like a separate trick.
 - **Completeness is consumed once**, in row 3, and nothing substitutes for it.
@@ -82,7 +82,7 @@ Two accounting facts, matching the pattern in [[Contraction Mappings and Fixed P
 - Row 3 lives in $H$: its output is an **element**. Only completeness produces elements.
 - Row 4 is a third, separate claim: the element produced lies **in $M$**.
 
-Merging rows 2 and 3 into "by the parallelogram law and completeness the limit exists" is the standard way to lose the distinction between *Cauchy* and *convergent* — see [[Closed vs Complete]] §3. Merging rows 3 and 4 loses the distinction between *complete* (a property of $H$) and *closed* (a property of $M$ relative to $H$).
+Merging rows 2 and 3 into "by the parallelogram law and completeness the limit exists" is the standard way to lose the distinction between *Cauchy* and *convergent* — see [Closed vs Complete](../../2_concept_clarification/Closed%20vs%20Complete.md) §3. Merging rows 3 and 4 loses the distinction between *complete* (a property of $H$) and *closed* (a property of $M$ relative to $H$).
 
 ---
 
@@ -115,7 +115,7 @@ If $c=\langle x-m^\ast,y\rangle\ne0$, take $t=c/\lVert y\rVert^2$: then $\varphi
 
 A subspace has more structure than a convex set — its elements can be scaled arbitrarily — and that surplus is exactly what turns an inequality (nearest) into an equality (orthogonal).
 
-> **Subspace $\ne$ closed subspace.** Closure under the vector-space operations does not imply topological closedness: polynomials form a subspace of $(C[0,1],\lVert\cdot\rVert_\infty)$ that is dense, hence not closed (Weierstrass). The word *closed* in the theorem cannot be dropped. See [[Closed vs Complete]].
+> **Subspace $\ne$ closed subspace.** Closure under the vector-space operations does not imply topological closedness: polynomials form a subspace of $(C[0,1],\lVert\cdot\rVert_\infty)$ that is dense, hence not closed (Weierstrass). The word *closed* in the theorem cannot be dropped. See [Closed vs Complete](../../2_concept_clarification/Closed%20vs%20Complete.md).
 
 ---
 
@@ -161,7 +161,7 @@ The transferable reading: **whenever a training objective is a squared $L^2$ dis
 
 ## 11. Practical Checklist
 
-1. Does the norm satisfy the parallelogram law? If not there is no inner product and the theorem is unavailable ([[Inner Product and Hilbert Spaces]] §7).
+1. Does the norm satisfy the parallelogram law? If not there is no inner product and the theorem is unavailable ([Inner Product and Hilbert Spaces](Inner%20Product%20and%20Hilbert%20Spaces.md) §7).
 2. Is the space complete?
 3. Is the target set non-empty, closed and convex? If not, expect existence or uniqueness to fail per §7.
 4. Is it a **closed subspace**? If yes, solve via $\langle x-m^\ast,y\rangle=0$; if only convex, you get existence and uniqueness but no formula.

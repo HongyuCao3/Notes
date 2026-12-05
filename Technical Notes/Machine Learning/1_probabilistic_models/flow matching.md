@@ -127,7 +127,7 @@ Interpretation: each condition induces **its own velocity field**, so the same s
 ## 7. What Flow Matching Is *Not*
 
 - It is **not** a model architecture. It is a *training objective* plus a *choice of path*.
-- It is **not** disjoint from diffusion. Gaussian diffusion paths are a special case of the paths flow matching can use. See [[Flow Matching vs Diffusion vs Blocked Latent]].
+- It is **not** disjoint from diffusion. Gaussian diffusion paths are a special case of the paths flow matching can use. See [Flow Matching vs Diffusion vs Blocked Latent](../2_concept_clarification/Flow%20Matching%20vs%20Diffusion%20vs%20Blocked%20Latent.md).
 - It is **not** tied to any particular data space. Running it on VAE latents rather than pixels changes nothing in the math.
 
 ---
@@ -148,5 +148,5 @@ Interpretation: each condition induces **its own velocity field**, so the same s
 
 ## Related
 
-- [[diffusion model]]
-- [[Flow Matching vs Diffusion vs Blocked Latent]]
+- [diffusion model](diffusion%20model.md)
+- [Flow Matching vs Diffusion vs Blocked Latent](../2_concept_clarification/Flow%20Matching%20vs%20Diffusion%20vs%20Blocked%20Latent.md)

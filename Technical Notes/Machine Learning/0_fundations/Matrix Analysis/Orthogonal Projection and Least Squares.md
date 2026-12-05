@@ -1,7 +1,7 @@
 # Orthogonal Projection and Least Squares
 
 > Scope: least-squares problem, normal equations, projection matrix $P$ and $I-P$, invertibility of $A^{\mathsf T}A$, orthonormal-basis form $P=QQ^{\mathsf T}$, QR. Source: matrix analysis lecture M2 (slides: `E:\Matrix Analysis Learning`).
-> Companion notes: [[Four Fundamental Subspaces and Rank]] (M1 — the four subspaces used throughout), [[Matrix Analysis for Machine Learning]] (index).
+> Companion notes: [Four Fundamental Subspaces and Rank](Four%20Fundamental%20Subspaces%20and%20Rank.md) (M1 — the four subspaces used throughout), [Matrix Analysis for Machine Learning](Matrix%20Analysis%20for%20Machine%20Learning.md) (index).
 > Style: formulas and conclusions only; geometry, the toy walkthrough and the step-by-step derivations live in the M2 slides. What is written here is deliberately what the slides *state without proof* plus what later lectures will cite.
 
 ---

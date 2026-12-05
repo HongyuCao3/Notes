@@ -2,8 +2,8 @@
 
 > Scope: what *finite-dimensional* means, how to check it, and why $C[0,1]$ is infinite-dimensional.
 > This is a purely **algebraic** notion — no norm, no distance, no limits are involved.
-> Companion notes: [[Normed Spaces]], [[Metric Spaces]], [[Induced Structures]].
-> Needed by: the "all norms are equivalent in finite dimension" theorem in [[Normed Spaces]] §8–§9.
+> Companion notes: [Normed Spaces](Normed%20Spaces.md), [Metric Spaces](Metric%20Spaces.md), [Induced Structures](Induced%20Structures.md).
+> Needed by: the "all norms are equivalent in finite dimension" theorem in [Normed Spaces](Normed%20Spaces.md) §8–§9.
 
 ---
 
@@ -98,7 +98,7 @@ Construction B is the more telling one: the height on each small piece can be tu
 | Completeness | same under every norm | can depend on the norm |
 | Example | $\mathbb{R}^n$ | $C[0,1]$, $\ell^p$, $L^p$ |
 
-This single distinction is the reason $(C[0,1],\lVert\cdot\rVert_\infty)$ is complete while $(C[0,1],\lVert\cdot\rVert_1)$ is not — see [[Normed Spaces]] §9–§10. In $\mathbb{R}^n$ that situation cannot arise.
+This single distinction is the reason $(C[0,1],\lVert\cdot\rVert_\infty)$ is complete while $(C[0,1],\lVert\cdot\rVert_1)$ is not — see [Normed Spaces](Normed%20Spaces.md) §9–§10. In $\mathbb{R}^n$ that situation cannot arise.
 
 ---
 

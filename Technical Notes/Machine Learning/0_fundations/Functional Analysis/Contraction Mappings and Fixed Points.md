@@ -1,7 +1,7 @@
 # Contraction Mappings and Fixed Points
 
 > Scope: fixed points, contraction mappings, the Banach fixed point theorem, and what each hypothesis is actually doing. Source: functional analysis lecture L4.
-> Companion notes: [[Metric Spaces]], [[Banach Spaces and Completeness]], [[Fixed Point Theory for Residual and Implicit Networks]].
+> Companion notes: [Metric Spaces](Metric%20Spaces.md), [Banach Spaces and Completeness](Banach%20Spaces%20and%20Completeness.md), [Fixed Point Theory for Residual and Implicit Networks](../../3_framework_applicability/Fixed%20Point%20Theory%20for%20Residual%20and%20Implicit%20Networks.md).
 
 ---
 
@@ -87,7 +87,7 @@ The proof is step 2 verbatim: consecutive gaps bound $d(x_n,x_m)$ by a tail of a
 
 - The converse is false: $x_n=\sum_{k\le n}(-1)^k/k$ converges (so is Cauchy) while $\sum 1/k=\infty$.
 - Standard repair: every Cauchy sequence has a **subsequence** with summable gaps. This is the device used to prove $L^p$ is complete.
-- Normed version: absolutely convergent $\Rightarrow$ convergent — and that implication *characterises* Banach spaces ([[Banach Spaces and Completeness]] §3). The lemma and completeness are the two halves of the same statement.
+- Normed version: absolutely convergent $\Rightarrow$ convergent — and that implication *characterises* Banach spaces ([Banach Spaces and Completeness](Banach%20Spaces%20and%20Completeness.md) §3). The lemma and completeness are the two halves of the same statement.
 
 ---
 
@@ -101,7 +101,7 @@ The proof is step 2 verbatim: consecutive gaps bound $d(x_n,x_m)$ by a tail of a
 | uniform $q$ (only strict $<$) | $T(x)=x+\tfrac1x$ on $[1,\infty)$ | 1–2 | no single decay factor to unroll |
 | $T(X)\subseteq X$ | image leaves $X$ | 1 | $x_2$ is undefined |
 
-**Repair for the last row**: shrink $X$ to a closed subset that $T$ maps into itself. Legitimate because closed subsets of complete spaces stay complete ([[Banach Spaces and Completeness]] §7). Shrinking the domain is the first thing to try, not a reason to abandon the theorem.
+**Repair for the last row**: shrink $X$ to a closed subset that $T$ maps into itself. Legitimate because closed subsets of complete spaces stay complete ([Banach Spaces and Completeness](Banach%20Spaces%20and%20Completeness.md) §7). Shrinking the domain is the first thing to try, not a reason to abandon the theorem.
 
 ---
 
@@ -136,7 +136,7 @@ If some iterate $T^k$ ($k\ge1$) is a contraction, then $T$ still has a unique fi
 
 - **Applies**: value iteration in reinforcement learning — the Bellman operator is a $\gamma$-contraction in the sup norm, so the optimal value function exists and is unique.
 - **Does not apply**: gradient descent on a general network, where no uniform $q<1$ exists. Note that even if it did, the conclusion "every starting point converges to the same limit" would be fatal for a feature extractor — all inputs would collapse to one representation.
-- Full treatment, including why residual connections deliberately sit at $q\approx1$: [[Fixed Point Theory for Residual and Implicit Networks]].
+- Full treatment, including why residual connections deliberately sit at $q\approx1$: [Fixed Point Theory for Residual and Implicit Networks](../../3_framework_applicability/Fixed%20Point%20Theory%20for%20Residual%20and%20Implicit%20Networks.md).
 
 ---
 

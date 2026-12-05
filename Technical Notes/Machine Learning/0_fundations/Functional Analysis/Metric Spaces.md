@@ -1,7 +1,7 @@
 # Metric Spaces
 
 > Scope: distance, convergence, Cauchy sequences, completeness. Source: functional analysis lecture L1.
-> Companion notes: [[Normed Spaces]], [[Metric vs Norm]], [[Induced Structures]].
+> Companion notes: [Normed Spaces](Normed%20Spaces.md), [Metric vs Norm](../../2_concept_clarification/Metric%20vs%20Norm.md), [Induced Structures](Induced%20Structures.md).
 
 ---
 
@@ -77,7 +77,7 @@ $d$ is a **metric** on $X$ iff for all $x,y,z \in X$:
 - The subject is the **space**, not one sequence: the definition quantifies over all Cauchy sequences.
 - The limit must land in $X$. A limit existing in some larger space is precisely the failure mode.
 - Counterexample: $\mathbb{Q}$ with $d(x,y)=|x-y|$. The sequence $1,\ 1.4,\ 1.41,\dots$ is Cauchy but $\sqrt2 \notin \mathbb{Q}$ — the space has a hole.
-- Completeness is not a property of the set alone; it depends on the metric (see [[Normed Spaces]] §10 for $C[0,1]$ under two different norms).
+- Completeness is not a property of the set alone; it depends on the metric (see [Normed Spaces](Normed%20Spaces.md) §10 for $C[0,1]$ under two different norms).
 
 ---
 

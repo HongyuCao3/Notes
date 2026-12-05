@@ -152,7 +152,7 @@ $$\min_\theta \mathcal{L}(f_\theta(x), y)$$
 
 ## 🔬 Experiments *(one sentence per experiment — compress, don't transcribe)*
 
-> Fill from figures/tables first, prose second. Guide: [[Experiment Reading Protocol]].
+> Fill from figures/tables first, prose second. Guide: [Experiment Reading Protocol](Techniques/Experiment%20Reading%20Protocol.md).
 > Sentence grammar:
 > **[Exp] varies [IV] and measures [DV]; result [direction/magnitude]; supports [sub-claim] as [Verified / Indirect / Untested / Needs-extra]; alternative not ruled out: [X].**
 

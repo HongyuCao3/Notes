@@ -1,7 +1,7 @@
 # Banach Spaces and Completeness
 
 > Scope: what completeness buys you, how to decide whether a space has it, and why every existence proof in analysis needs it. Source: functional analysis lecture L3.
-> Companion notes: [[Metric Spaces]] (§4–5 define Cauchy and completeness), [[Normed Spaces]], [[Induced Structures]], [[Contraction Mappings and Fixed Points]].
+> Companion notes: [Metric Spaces](Metric%20Spaces.md) (§4–5 define Cauchy and completeness), [Normed Spaces](Normed%20Spaces.md), [Induced Structures](Induced%20Structures.md), [Contraction Mappings and Fixed Points](Contraction%20Mappings%20and%20Fixed%20Points.md).
 
 ---
 
@@ -21,7 +21,7 @@
 
 ## 1. Completeness, and What It Is a Property Of
 
-$(X,d)$ is **complete** iff every Cauchy sequence in $X$ converges to a limit **inside** $X$. Definition and the $\mathbb{Q}$ counterexample: [[Metric Spaces]] §5.
+$(X,d)$ is **complete** iff every Cauchy sequence in $X$ converges to a limit **inside** $X$. Definition and the $\mathbb{Q}$ counterexample: [Metric Spaces](Metric%20Spaces.md) §5.
 
 The point worth repeating: **completeness belongs to the pair, not to the set.**
 
@@ -32,13 +32,13 @@ The point worth repeating: **completeness belongs to the pair, not to the set.**
 
 So "is this space complete?" is not a well-posed question until the metric is named.
 
-Consequence, read together with [[Normed Spaces]]: on a finite-dimensional space all norms are equivalent, so the verdict cannot flip. On an infinite-dimensional space norms need not be equivalent, and the verdict **does** flip — §5 and §6 below are the same set with two norms and two opposite answers.
+Consequence, read together with [Normed Spaces](Normed%20Spaces.md): on a finite-dimensional space all norms are equivalent, so the verdict cannot flip. On an infinite-dimensional space norms need not be equivalent, and the verdict **does** flip — §5 and §6 below are the same set with two norms and two opposite answers.
 
 ---
 
 ## 2. Banach Space
 
-A **Banach space** is a normed space that is complete under the metric induced by its norm ([[Induced Structures]]).
+A **Banach space** is a normed space that is complete under the metric induced by its norm ([Induced Structures](Induced%20Structures.md)).
 
 $$\text{Banach} = \text{vector space} + \text{norm} + \text{completeness}$$
 
@@ -56,7 +56,7 @@ Almost every existence theorem in analysis has the same three-move shape:
 
 Move 2 delivers only "the approximations are settling down". Move 3 is what converts that into "the answer exists". Without a complete space there is no object to name, and the proof has nothing to return.
 
-Instances in this course: [[Contraction Mappings and Fixed Points]] §4 step 3; Picard–Lindelöf for ODEs; the Riesz–Fischer theorem for $L^p$.
+Instances in this course: [Contraction Mappings and Fixed Points](Contraction%20Mappings%20and%20Fixed%20Points.md) §4 step 3; Picard–Lindelöf for ODEs; the Riesz–Fischer theorem for $L^p$.
 
 **Series form of the same fact.** A normed space $V$ is Banach **iff** every absolutely convergent series in $V$ converges:
 
@@ -113,7 +113,7 @@ Let $X$ be complete and $M\subseteq X$. Then
 
 $$(M,d) \text{ is complete} \iff M \text{ is closed in } X.$$
 
-This is the workhorse: checking closedness is usually easier than rerunning a Cauchy argument. It is also what licenses the standard repair move "shrink the domain until the map no longer escapes it" — see [[Contraction Mappings and Fixed Points]] §6, where the shrunken domain must stay complete.
+This is the workhorse: checking closedness is usually easier than rerunning a Cauchy argument. It is also what licenses the standard repair move "shrink the domain until the map no longer escapes it" — see [Contraction Mappings and Fixed Points](Contraction%20Mappings%20and%20Fixed%20Points.md) §6, where the shrunken domain must stay complete.
 
 ---
 

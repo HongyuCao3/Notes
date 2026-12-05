@@ -2,7 +2,7 @@
 
 A guide for deciding what belongs in the appendix, how to organize it, and how
 each appendix section supports a main-text claim. Companion to
-[[Paper Writing Structure]] (main-text spine) and [[05_paper_alignment]]
+[Paper Writing Structure](Paper%20Writing%20Structure.md) (main-text spine) and [05_paper_alignment](../L4%20Experimental%20Execution%20&%20Evidence%20Layer/05_paper_alignment.md)
 (claim-to-section and claim-to-evidence mapping).
 
 ---
@@ -71,7 +71,7 @@ the specific axes on which the proposed method differs. Restrict the axes to
 those that establish novelty.
 
 Links to existing notes: this is the externalized form of
-"Related Work as Strategic Positioning" in [[05_paper_alignment]] — organize by
+"Related Work as Strategic Positioning" in [05_paper_alignment](../L4%20Experimental%20Execution%20&%20Evidence%20Layer/05_paper_alignment.md) — organize by
 the claim each prior method supports or challenges, not by taxonomy.
 
 **Worked example (ELF, Appendix A).** A comparison table of continuous
@@ -94,7 +94,7 @@ injected, how guidance is encoded, how conditions are dropped during training,
 how the final discrete output is read out.
 
 Links to existing notes: this is the paper-facing counterpart of the
-Provenance Requirements in [[04_reproducibility_and_logging]]. The log captures
+Provenance Requirements in [04_reproducibility_and_logging](../L3%20Engineering%20Contract%20Design%20&%20Coding/04_reproducibility_and_logging.md). The log captures
 the run; this appendix section captures the procedure a reader needs to
 regenerate it. The standard is scientific traceability — setup fully specified,
 randomness documented — not bitwise determinism.
@@ -111,7 +111,7 @@ and rules out alternative explanations. Each ablation isolates one choice and
 shows the choice is deliberate.
 
 Links to existing notes: this is the empirical instantiation of the
-Counter-Evidence and Mitigation Strategy fields in [[claim_template]]. An
+Counter-Evidence and Mitigation Strategy fields in [claim_template](claim_template.md). An
 ablation that removes an alternative explanation is the strongest form of
 counter-evidence handling, because the author raises the rival hypothesis and
 then refutes it with data.
@@ -165,7 +165,7 @@ from a named codebase with the conditioning and guidance modifications spelled
 out.
 
 Links to existing notes: this realizes the Traceability checklist in
-[[05_paper_alignment]] — every baseline omission justified, every reported
+[05_paper_alignment](../L4%20Experimental%20Execution%20&%20Evidence%20Layer/05_paper_alignment.md) — every baseline omission justified, every reported
 number reproducible.
 
 ---
@@ -192,7 +192,7 @@ example is representative.
 
 ## Claim-to-Appendix Mapping
 
-Extends the Claim-to-Section table in [[05_paper_alignment]]. Every appendix
+Extends the Claim-to-Section table in [05_paper_alignment](../L4%20Experimental%20Execution%20&%20Evidence%20Layer/05_paper_alignment.md). Every appendix
 section should trace to a main-text claim it supports.
 
 | Main-text claim | Supporting appendix function |
@@ -221,7 +221,7 @@ Mechanical, not subjective.
 
 ### Traceability
 - Each appendix section names the main-text claim it supports
-- Each reported number traces to a logged run (see [[04_reproducibility_and_logging]])
+- Each reported number traces to a logged run (see [04_reproducibility_and_logging](../L3%20Engineering%20Contract%20Design%20&%20Coding/04_reproducibility_and_logging.md))
 - Each ablation isolates a single variable
 
 ### Reporting discipline

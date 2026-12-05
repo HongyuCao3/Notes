@@ -1,6 +1,6 @@
 # Metric vs Norm — A Structured Note
 
-Related: [[Metric Spaces]], [[Normed Spaces]], [[Induced Structures]].
+Related: [Metric Spaces](../0_fundations/Functional%20Analysis/Metric%20Spaces.md), [Normed Spaces](../0_fundations/Functional%20Analysis/Normed%20Spaces.md), [Induced Structures](../0_fundations/Functional%20Analysis/Induced%20Structures.md).
 
 ## 1. One-Line Distinction
 
@@ -58,7 +58,7 @@ Because a norm interacts with addition and scaling:
 
 - **Scaling is predictable.** $\lVert \lambda x\rVert$ is determined by $\lVert x\rVert$. A bare metric gives no such rule.
 - **One ball determines all balls.** Every ball is a translated, scaled copy of the unit ball, so the geometry of a norm is a single convex symmetric shape (diamond / circle / square on $\mathbb{R}^2$).
-- **Comparison theory exists.** Two norms can be compared by constants, $c_1\lVert x\rVert \le \lvert x\rvert \le c_2\lVert x\rVert$ — the notion of *equivalent norms* (see [[Normed Spaces]]). Two arbitrary metrics have no such clean comparison.
+- **Comparison theory exists.** Two norms can be compared by constants, $c_1\lVert x\rVert \le \lvert x\rvert \le c_2\lVert x\rVert$ — the notion of *equivalent norms* (see [Normed Spaces](../0_fundations/Functional%20Analysis/Normed%20Spaces.md)). Two arbitrary metrics have no such clean comparison.
 - **Operators can be measured.** $\lVert T\rVert = \sup_{\lVert x\rVert\le 1}\lVert Tx\rVert$ needs linearity plus a norm; it gives Lipschitz control of network layers (spectral normalization). No analogue from a metric alone.
 
 ---

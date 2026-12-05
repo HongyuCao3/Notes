@@ -1,7 +1,7 @@
 # Induced: What the Word Means in Mathematics
 
 > Terminology note. Scope: the meaning of the word "induced" and examples of its use. Nothing else.
-> Encountered in "a norm **induces** a metric" ([[Functional Analysis for Machine Learning]], L2).
+> Encountered in "a norm **induces** a metric" ([Functional Analysis for Machine Learning](Functional%20Analysis%20for%20Machine%20Learning.md), L2).
 
 ---
 

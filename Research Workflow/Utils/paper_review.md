@@ -40,7 +40,7 @@
 **Example:**  
 > “More qualitative analysis of attention weights is needed. Which source dominates in the second attention layer? What kinds of errors are corrected?”
 
-> Experiment checks shared with [[Experiment Reading Protocol]] §3 (fairness, metric–claim match, ablation isolation, stability, alternative explanation).
+> Experiment checks shared with [Experiment Reading Protocol](../L0%20Knowledge%20Archiving%20&%20External%20Contract%20Extraction%20Layer/Techniques/Experiment%20Reading%20Protocol.md) §3 (fairness, metric–claim match, ablation isolation, stability, alternative explanation).
 
 ---
 

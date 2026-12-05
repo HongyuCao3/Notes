@@ -1,7 +1,7 @@
 # Normed Spaces and Equivalence of Norms
 
 > Scope: norm axioms, unit balls, norms on function spaces, and when two norms are interchangeable. Source: functional analysis lecture L2.
-> Companion notes: [[Metric Spaces]], [[Metric vs Norm]], [[Induced Structures]], [[Dimension of a Vector Space]].
+> Companion notes: [Metric Spaces](Metric%20Spaces.md), [Metric vs Norm](../../2_concept_clarification/Metric%20vs%20Norm.md), [Induced Structures](Induced%20Structures.md), [Dimension of a Vector Space](Dimension%20of%20a%20Vector%20Space.md).
 > Completeness / Banach spaces: next lecture, not covered here.
 
 ---
@@ -44,7 +44,7 @@ The pair $(X,\lVert\cdot\rVert)$ is a **normed space**.
 
 $$d(x,y) := \lVert x-y\rVert$$
 
-satisfies the metric axioms, so every normed space is automatically a metric space and the whole vocabulary of [[Metric Spaces]] applies. The converse fails — see [[Metric vs Norm]].
+satisfies the metric axioms, so every normed space is automatically a metric space and the whole vocabulary of [Metric Spaces](Metric%20Spaces.md) applies. The converse fails — see [Metric vs Norm](../../2_concept_clarification/Metric%20vs%20Norm.md).
 
 ---
 
@@ -100,7 +100,7 @@ Consequence: under equivalence you never have to say which norm you meant. Witho
 
 ## 8. Finite Dimension: All Norms Are Equivalent
 
-*What "finite-dimensional" means and how to check it: [[Dimension of a Vector Space]].*
+*What "finite-dimensional" means and how to check it: [Dimension of a Vector Space](Dimension%20of%20a%20Vector%20Space.md).*
 
 **Theorem.** On a finite-dimensional real vector space, any two norms are equivalent.
 

@@ -1,6 +1,6 @@
 # Gaussian as the Maximum-Entropy Distribution (Fixed Variance)
 
-> Companion fact to [[lagrange multiplier]]. Used to justify "push the (projected) representation distribution toward Gaussian" as an information-maximizing, anti-collapse regularizer (e.g. SIGReg in JEPA-style world models).
+> Companion fact to [lagrange multiplier](lagrange%20multiplier.md). Used to justify "push the (projected) representation distribution toward Gaussian" as an information-maximizing, anti-collapse regularizer (e.g. SIGReg in JEPA-style world models).
 
 ---
 
@@ -88,4 +88,4 @@ $$h(g) = \frac12\ln(2\pi e\,\sigma^2)$$
 
 This is the reason "make the (projected) representation distribution look Gaussian" is a valid proxy for "maximize information content / prevent collapse": under a fixed second moment, Gaussian is the *unique* shape achieving max entropy, so pushing toward it (while normalizing scale) pushes toward the max-information configuration for that scale.
 
-Contrast with [[variational autoencoder]]: VAE's Gaussian target is a **per-sample** latent posterior, matched to a fixed prior so that sampling + decoding can generate new data — it's tied to a reconstruction/generation objective. The max-entropy Gaussian here is a **population-level**, generation-free fact: no decoder, no sampling, just "don't throw away information at a given scale."
+Contrast with [variational autoencoder](../1_probabilistic_models/variational%20autoencoder.md): VAE's Gaussian target is a **per-sample** latent posterior, matched to a fixed prior so that sampling + decoding can generate new data — it's tied to a reconstruction/generation objective. The max-entropy Gaussian here is a **population-level**, generation-free fact: no decoder, no sampling, just "don't throw away information at a given scale."

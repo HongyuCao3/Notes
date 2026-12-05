@@ -4,7 +4,7 @@
 
 ## What This File Answers
 
-When is the Banach fixed point theorem the **right tool** for a deep-learning iteration, and when does it only look like one? This is a framework-applicability question; the theorem itself, its proof skeleton and its failure modes live in [[Contraction Mappings and Fixed Points]].
+When is the Banach fixed point theorem the **right tool** for a deep-learning iteration, and when does it only look like one? This is a framework-applicability question; the theorem itself, its proof skeleton and its failure modes live in [Contraction Mappings and Fixed Points](../0_fundations/Functional%20Analysis/Contraction%20Mappings%20and%20Fixed%20Points.md).
 
 ---
 
@@ -39,7 +39,7 @@ Constraining $\operatorname{Lip}(g)<1$ makes $y=x+g(x)$ invertible, and the inve
 
 $$\lVert x-x_n\rVert\le\frac{\operatorname{Lip}(g)^{\,n}}{1-\operatorname{Lip}(g)}\,\lVert x_1-x_0\rVert,$$
 
-which is the a priori bound of [[Contraction Mappings and Fixed Points]] §7 verbatim. Note carefully **which** map contracts: the forward block $I+g$ does not, the inversion helper does.
+which is the a priori bound of [Contraction Mappings and Fixed Points](../0_fundations/Functional%20Analysis/Contraction%20Mappings%20and%20Fixed%20Points.md) §7 verbatim. Note carefully **which** map contracts: the forward block $I+g$ does not, the inversion helper does.
 
 The same constraint also makes the log-determinant power series converge:
 
@@ -82,7 +82,7 @@ The geometric series shows up three times as the same object:
 
 | Appearance | Form | Where |
 |---|---|---|
-| error bound | $\sum_k q^k=\dfrac1{1-q}$ | [[Contraction Mappings and Fixed Points]] §7 |
+| error bound | $\sum_k q^k=\dfrac1{1-q}$ | [Contraction Mappings and Fixed Points](../0_fundations/Functional%20Analysis/Contraction%20Mappings%20and%20Fixed%20Points.md) §7 |
 | implicit backpropagation | $(I-A)^{-1}=\sum_k A^k$ (Neumann series) | DEQ |
 | log-det estimation | $\operatorname{tr}\log(I+J)=\sum_k\frac{(-1)^{k+1}}{k}\operatorname{tr}(J^k)$ | invertible ResNet |
 

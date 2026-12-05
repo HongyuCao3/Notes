@@ -5,8 +5,8 @@
 
 | Note | Origin | Status |
 |---|---|---|
-| [[Cosine Similarity as a Latent-Space Metric]] | L5, angles and the choice of inner product | 等待调研 |
-| [[Knowledge Distillation as Function-Space Projection]] | L5, squared-$L^2$ objectives and the projection theorem | 等待调研 |
+| [Cosine Similarity as a Latent-Space Metric](Cosine%20Similarity%20as%20a%20Latent-Space%20Metric.md) | L5, angles and the choice of inner product | 等待调研 |
+| [Knowledge Distillation as Function-Space Projection](Knowledge%20Distillation%20as%20Function-Space%20Projection.md) | L5, squared-$L^2$ objectives and the projection theorem | 等待调研 |
 
 ## Conventions
 

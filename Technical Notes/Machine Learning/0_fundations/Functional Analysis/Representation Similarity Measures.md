@@ -1,8 +1,8 @@
 # Representation Similarity Measures — CKA, CCA, and the Functional Alternatives
 
 > **Status: 待学习 / not yet studied.** This is a **post-course extension**, parked until the functional analysis series is finished. What follows is a map with enough anchors to start from, not a worked note.
-> Prerequisites already in place: [[Inner Product and Hilbert Spaces]] (Frobenius inner product, Cauchy–Schwarz, angles), [[The Projection Theorem]] (subspaces, projections). Principal angles are the one genuinely new ingredient.
-> Motivated by [[Cosine Similarity as a Latent-Space Metric]] — these are the measures built to avoid its failure modes.
+> Prerequisites already in place: [Inner Product and Hilbert Spaces](Inner%20Product%20and%20Hilbert%20Spaces.md) (Frobenius inner product, Cauchy–Schwarz, angles), [The Projection Theorem](The%20Projection%20Theorem.md) (subspaces, projections). Principal angles are the one genuinely new ingredient.
+> Motivated by [Cosine Similarity as a Latent-Space Metric](../../../../Research%20Opportunities/Cosine%20Similarity%20as%20a%20Latent-Space%20Metric.md) — these are the measures built to avoid its failure modes.
 
 ---
 
@@ -15,7 +15,7 @@ Both mainstream families turn out to be the L5 material applied one level up:
 | **CKA** | cosine similarity between two **Gram matrices** under the Frobenius inner product |
 | **CCA / SVCCA** | cosines of the **principal angles** between two subspaces |
 
-Neither is a new idea about similarity. They are the same $\cos\theta$, applied to a better-chosen object — which is exactly the lesson of [[Cosine Similarity as a Latent-Space Metric]]: **if the geometry is wrong, change the object you take the angle between.**
+Neither is a new idea about similarity. They are the same $\cos\theta$, applied to a better-chosen object — which is exactly the lesson of [Cosine Similarity as a Latent-Space Metric](../../../../Research%20Opportunities/Cosine%20Similarity%20as%20a%20Latent-Space%20Metric.md): **if the geometry is wrong, change the object you take the angle between.**
 
 ---
 
@@ -52,7 +52,7 @@ SVCCA = SVD first (discard low-variance directions, which in neural activations 
 | **Representational** | intermediate **activations** | CKA, CCA/SVCCA, RSA, Procrustes |
 | **Functional** | model **outputs / behaviour** | output agreement, disagreement rate, churn, model stitching |
 
-Treating a network as a *function* — the framing of [[Knowledge Distillation as Function-Space Projection]] — means the functional family is the right one. CKA answers "do the internals look alike", which is a **weaker and different** question; the two families can disagree.
+Treating a network as a *function* — the framing of [Knowledge Distillation as Function-Space Projection](../../../../Research%20Opportunities/Knowledge%20Distillation%20as%20Function-Space%20Projection.md) — means the functional family is the right one. CKA answers "do the internals look alike", which is a **weaker and different** question; the two families can disagree.
 
 **Model stitching** is the closest thing to a functional-equivalence test: splice network A's first half onto B's second half with a trainable alignment layer; if accuracy survives, the representations are interchangeable *in use*.
 

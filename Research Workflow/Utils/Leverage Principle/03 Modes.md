@@ -28,13 +28,13 @@ Paper 模式的杠杆权重是 1，不是 0。这是 Focal Loss 案例得出的�
 
 ## Packaging 的特殊之处
 
-Packaging 不重新打分，只检查两件事。一是新意和杠杆有没有**被读者看见**：讲清「为什么之前没人这样想」，把具体 trick 上升为一般原则，给方法起一个名字。二是措辞有没有超过证据，对应 [[Motivation Forumaltion|Motivation Formulation]] 里的 Strength Ladder 和 L2 的 Claim–Evidence 矩阵。
+Packaging 不重新打分，只检查两件事。一是新意和杠杆有没有**被读者看见**：讲清「为什么之前没人这样想」，把具体 trick 上升为一般原则，给方法起一个名字。二是措辞有没有超过证据，对应 [Motivation Formulation](../../../Idea%20Notes/Motivation%20Forumaltion.md) 里的 Strength Ladder 和 L2 的 Claim–Evidence 矩阵。
 
 简单的想法容易被审稿人认为没有新意。应对办法是让新意被看见，而不是人为增加复杂度。
 
 ## 如何避免刻板
 
-1. **权重是默认值**。可以改，但要在 [[05 Case Log]] 里写理由
+1. **权重是默认值**。可以改，但要在 [05 Case Log](05%20Case%20Log.md) 里写理由
 2. **混合项目只有一个主 mode**。按最终交付物选主 mode，其他 mode 只在分数接近时参考
 3. **mode 随阶段切换**。Research Line 里的每篇论文用 Paper 模式；论文里长出的工具用 Tool 模式；做完之后用 Packaging 模式
 4. **新任务就加一行**。在上面两张表里各加一行即可，不动五个维度的定义

@@ -1,8 +1,8 @@
 # Cosine Similarity as a Latent-Space Metric — What It Actually Measures
 
 > **Status: 等待调研 / awaiting investigation.** Nothing here has been verified beyond the cited papers; the unifying framing in §2 and the open questions in §5 are conjecture.
-> Opened 2026-08-08, out of the L5 discussion on angles ([[Inner Product and Hilbert Spaces]] §6).
-> Related: [[Representation Similarity Measures]] (the measures that try to fix this), [[Knowledge Distillation as Function-Space Projection]].
+> Opened 2026-08-08, out of the L5 discussion on angles ([Inner Product and Hilbert Spaces](../Technical%20Notes/Machine%20Learning/0_fundations/Functional%20Analysis/Inner%20Product%20and%20Hilbert%20Spaces.md) §6).
+> Related: [Representation Similarity Measures](../Technical%20Notes/Machine%20Learning/0_fundations/Functional%20Analysis/Representation%20Similarity%20Measures.md) (the measures that try to fix this), [Knowledge Distillation as Function-Space Projection](Knowledge%20Distillation%20as%20Function-Space%20Projection.md).
 
 ---
 
@@ -21,7 +21,7 @@ Cosine similarity is the default evaluation metric for latent/embedding spaces a
 
 ## 2. The Unifying Framing (this is the conjecture worth testing)
 
-All four follow from one fact established in [[Inner Product and Hilbert Spaces]]:
+All four follow from one fact established in [Inner Product and Hilbert Spaces](../Technical%20Notes/Machine%20Learning/0_fundations/Functional%20Analysis/Inner%20Product%20and%20Hilbert%20Spaces.md):
 
 $$\cos\theta=\frac{\langle x,y\rangle}{\lVert x\rVert\lVert y\rVert}\quad\text{is a function of the \emph{chosen} inner product.}$$
 

@@ -1,7 +1,7 @@
 # Closed vs Complete
 
 > Scope: two words that the Chinese 闭 and the English *closed* both overload, and how "closed" differs from "complete". What each one is a property **of**, the implications between them, and one counterexample per failure.
-> Companion notes: [[Banach Spaces and Completeness]], [[Metric Spaces]], [[The Projection Theorem]], [[Metric vs Norm]].
+> Companion notes: [Banach Spaces and Completeness](../0_fundations/Functional%20Analysis/Banach%20Spaces%20and%20Completeness.md), [Metric Spaces](../0_fundations/Functional%20Analysis/Metric%20Spaces.md), [The Projection Theorem](../0_fundations/Functional%20Analysis/The%20Projection%20Theorem.md), [Metric vs Norm](Metric%20vs%20Norm.md).
 
 ---
 
@@ -26,7 +26,7 @@ The confusion is not a translation artefact; it exists in the source language to
 
 Two immediate consequences.
 
-**Inner products never appear in a closure condition.** $\langle\cdot,\cdot\rangle:X\times X\to\mathbb{R}$ sends two vectors to a *scalar*; the output already leaves $X$, so "closed under the inner product" is not a well-formed statement. Only operations whose output lands back in $X$ — addition, scalar multiplication, convex combination — admit closure conditions. The inner product does interact with closedness, but through **continuity**: $z\mapsto\langle z,y\rangle$ is continuous by Cauchy–Schwarz, which is why $M^\perp$ is always a closed set ([[The Projection Theorem]] §9).
+**Inner products never appear in a closure condition.** $\langle\cdot,\cdot\rangle:X\times X\to\mathbb{R}$ sends two vectors to a *scalar*; the output already leaves $X$, so "closed under the inner product" is not a well-formed statement. Only operations whose output lands back in $X$ — addition, scalar multiplication, convex combination — admit closure conditions. The inner product does interact with closedness, but through **continuity**: $z\mapsto\langle z,y\rangle$ is continuous by Cauchy–Schwarz, which is why $M^\perp$ is always a closed set ([The Projection Theorem](../0_fundations/Functional%20Analysis/The%20Projection%20Theorem.md) §9).
 
 **Closed under operations $\ne$ closed set.** Polynomials form a subspace of $(C[0,1],\lVert\cdot\rVert_\infty)$ — closed under addition and scaling — but by Weierstrass approximation they are **dense**, so their closure is all of $C[0,1]$ and they are not a closed set. This is why the projection theorem says *closed subspace* and not just *subspace*.
 
@@ -48,7 +48,7 @@ Concretely, take the sequence $(1/n)$:
 
 Same sequence, Cauchy-ness unchanged, convergence lost. Correspondingly $(0,1)$ is not closed **in $\mathbb{R}$**, yet $(0,1)$ *is* closed in itself — every space is both open and closed in itself, because there is no "outside" left.
 
-So "is this set closed?" is ill-posed until the ambient space is named, exactly as "is this space complete?" is ill-posed until the metric is named ([[Banach Spaces and Completeness]] §1).
+So "is this set closed?" is ill-posed until the ambient space is named, exactly as "is this space complete?" is ill-posed until the metric is named ([Banach Spaces and Completeness](../0_fundations/Functional%20Analysis/Banach%20Spaces%20and%20Completeness.md) §1).
 
 **Why the definition of completeness uses Cauchy and not convergence.** "Every convergent sequence converges" is vacuous. Cauchy is the useful condition precisely because it is checkable **without knowing whether a limit exists** — which is what lets a proof build a sequence first and produce its limit afterwards.
 
@@ -68,7 +68,7 @@ Let $M\subseteq X$, $X$ a metric space.
 |---|---|---|
 | $M$ complete $\Rightarrow$ $M$ closed in $X$ | **always true** | if $x_n\in M$, $x_n\to x\in X$, then $(x_n)$ is Cauchy, so it converges in $M$; limits are unique, so $x\in M$ |
 | $M$ closed $\Rightarrow$ $M$ complete | **false in general** | $X=\mathbb{Q}$, $M=\{q\in\mathbb{Q}:0\le q\le1\}$: closed in $\mathbb{Q}$, but a rational sequence approaching $1/\sqrt2$ is Cauchy with no limit in $M$ |
-| $X$ complete **and** $M$ closed $\Rightarrow$ $M$ complete | **true** | the closed-subset criterion, [[Banach Spaces and Completeness]] §7 |
+| $X$ complete **and** $M$ closed $\Rightarrow$ $M$ complete | **true** | the closed-subset criterion, [Banach Spaces and Completeness](../0_fundations/Functional%20Analysis/Banach%20Spaces%20and%20Completeness.md) §7 |
 | $M$ a subspace $\Rightarrow$ $M$ closed | **false** | polynomials in $(C[0,1],\lVert\cdot\rVert_\infty)$ |
 
 So inside a complete ambient space the two coincide — $M$ complete $\iff$ $M$ closed — and that equivalence is what makes "closed" the practical hypothesis to state: it is verified by inspecting boundary points, not by rerunning a Cauchy argument.

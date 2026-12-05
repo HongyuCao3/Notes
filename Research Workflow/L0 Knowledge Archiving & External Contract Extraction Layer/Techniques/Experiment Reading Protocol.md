@@ -1,7 +1,7 @@
 # Experiment Reading Protocol (Compression Method)
 
 > Goal: compress every experiment into one sentence with fixed grammar, and the whole paper into one evidence tally.
-> Used with the 🔬 Experiments section of [[Paper Reading]].
+> Used with the 🔬 Experiments section of [Paper Reading](../Paper%20Reading.md).
 
 ---
 

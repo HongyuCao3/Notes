@@ -74,7 +74,7 @@ where:
 - $v_\theta(x_t,t)$: predicted direction and speed of travel at state $x_t$, time $t$.
 - $x_1 - x_0$: the ground-truth displacement from noise to data under a straight-line path.
 
-Slogan: **flow matching learns where to move next.** Details in [[flow matching]].
+Slogan: **flow matching learns where to move next.** Details in [flow matching](../1_probabilistic_models/flow%20matching.md).
 
 ---
 
@@ -89,7 +89,7 @@ Slogan: **flow matching learns where to move next.** Details in [[flow matching]
 | Simulation during training | no | no |
 | Typical NFE | high (tens to hundreds) | often lower |
 
-Note the third row: "diffusion must be stochastic" is a **myth** — see [[DDPM vs DDIM]]. Determinism is a property of the sampler, not of the training objective.
+Note the third row: "diffusion must be stochastic" is a **myth** — see [DDPM vs DDIM](DDPM%20vs%20DDIM.md). Determinism is a property of the sampler, not of the training objective.
 
 ---
 
@@ -166,7 +166,7 @@ Consequences:
 
 ## Related
 
-- [[flow matching]]
-- [[diffusion model]]
-- [[DDPM vs DDIM]]
-- [[Latent Space Clarification]]
+- [flow matching](../1_probabilistic_models/flow%20matching.md)
+- [diffusion model](../1_probabilistic_models/diffusion%20model.md)
+- [DDPM vs DDIM](DDPM%20vs%20DDIM.md)
+- [Latent Space Clarification](Latent%20Space%20Clarification.md)

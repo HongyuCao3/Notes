@@ -1,8 +1,8 @@
 # t-SNE: What You Can and Cannot Read
 
 > Scope: correct interpretation of t-SNE maps — objective, perplexity, readable vs unreadable features, UMAP comparison, diagnostics.
-> Source: deep-dive of TODO 1.1 (from 2026-08-01 review of [[representation learning vs manifold learning]]).
-> Companion notes: [[Metric Spaces]], [[Cosine Similarity as a Latent-Space Metric]].
+> Source: deep-dive of TODO 1.1 (from 2026-08-01 review of [representation learning vs manifold learning](../2_concept_clarification/representation%20learning%20vs%20manifold%20learning.md)).
+> Companion notes: [Metric Spaces](Functional%20Analysis/Metric%20Spaces.md), [Cosine Similarity as a Latent-Space Metric](../../../Research%20Opportunities/Cosine%20Similarity%20as%20a%20Latent-Space%20Metric.md).
 
 ---
 
@@ -44,7 +44,7 @@ $$\mathcal{L} = \mathrm{KL}(P \,\|\, Q) = \sum_{i \neq j} p_{ij} \log \frac{p_{i
 
 **Three structural facts that drive everything below:**
 
-- **KL is not a metric.** It is asymmetric and violates the triangle inequality, failing two of the three axioms in [[Metric Spaces]] §1.
+- **KL is not a metric.** It is asymmetric and violates the triangle inequality, failing two of the three axioms in [Metric Spaces](Functional%20Analysis/Metric%20Spaces.md) §1.
 - **KL's asymmetry sets priorities.** A pair with large $p_{ij}$ but small $q_{ij}$ (true neighbors torn apart) costs a lot; a pair with small $p_{ij}$ but large-ish $q_{ij}$ costs little.
 	- Consequence: local neighborhoods are protected; the arrangement of far-apart structure is left nearly unconstrained.
 - **Both sides are normalized.** Only *relative* neighbor probabilities survive; absolute distances are destroyed before optimization even starts.
@@ -79,7 +79,7 @@ $$\mathrm{Perp}(P_i) = 2^{H(P_i)}, \qquad H(P_i) = -\sum_j p_{j\mid i} \log_2 p_
 - **Cluster membership** of well-separated groups — if the same grouping survives across perplexities and random seeds.
 - **Local neighbor identity**: within a small patch, "these points are each other's nearest neighbors" is the one thing the loss actively protects.
 - **Topological motif**: smooth trajectory/loop vs discrete clumps.
-	- This is the diagnostic used in [[representation learning vs mainfold learning 2]] §4: smooth trajectories support the manifold assumption; discrete jumps suggest semantic/combinatorial structure.
+	- This is the diagnostic used in [representation learning vs mainfold learning 2](../2_concept_clarification/representation%20learning%20vs%20mainfold%20learning%202.md) §4: smooth trajectories support the manifold assumption; discrete jumps suggest semantic/combinatorial structure.
 - **Gross outliers** — cautiously, and only after checking they are not low-perplexity artifacts.
 
 ---
@@ -96,7 +96,7 @@ $$\mathrm{Perp}(P_i) = 2^{H(P_i)}, \qquad H(P_i) = -\sum_j p_{j\mid i} \log_2 p_
 | "The x-axis means something" | The loss depends only on pairwise $\|y_i - y_j\|$; the map is defined only up to rotation/reflection/translation |
 
 - One-line summary of the whole table: **the map is a neighborhood diagram, not a scale drawing.**
-- Category-error link: reading Euclidean distances off a map never trained to preserve them repeats the [[Cosine Similarity as a Latent-Space Metric]] mistake — trusting a geometric quantity that no objective ever certified.
+- Category-error link: reading Euclidean distances off a map never trained to preserve them repeats the [Cosine Similarity as a Latent-Space Metric](../../../Research%20Opportunities/Cosine%20Similarity%20as%20a%20Latent-Space%20Metric.md) mistake — trusting a geometric quantity that no objective ever certified.
 
 ---
 
@@ -133,9 +133,9 @@ $$\mathrm{Perp}(P_i) = 2^{H(P_i)}, \qquad H(P_i) = -\sum_j p_{j\mid i} \log_2 p_
 
 ## 7. Correspondence with Earlier Notes
 
-- **[[Metric Spaces]]**: "fix the ruler first" — t-SNE's ruler is a neighbor distribution, so only neighbor statements are licensed.
-- **[[representation learning vs mainfold learning 2]]**: the trajectory-vs-clump diagnostic (§3 here) is the correct use of t-SNE within that decision rule.
-- **[[Cosine Similarity as a Latent-Space Metric]]**: same unified failure mode — a geometric reading is valid only if some training objective certified that geometry.
+- **[Metric Spaces](Functional%20Analysis/Metric%20Spaces.md)**: "fix the ruler first" — t-SNE's ruler is a neighbor distribution, so only neighbor statements are licensed.
+- **[representation learning vs mainfold learning 2](../2_concept_clarification/representation%20learning%20vs%20mainfold%20learning%202.md)**: the trajectory-vs-clump diagnostic (§3 here) is the correct use of t-SNE within that decision rule.
+- **[Cosine Similarity as a Latent-Space Metric](../../../Research%20Opportunities/Cosine%20Similarity%20as%20a%20Latent-Space%20Metric.md)**: same unified failure mode — a geometric reading is valid only if some training objective certified that geometry.
 - Forward link (TODO 1.2): Gromov–Hausdorff distance formalizes what "two spaces have the same metric structure" would even mean — the property t-SNE never targets.
 
 ---

@@ -3,12 +3,12 @@
 > Notes for the matrix analysis lecture series (slides in Chinese, notes in English).
 > Slides & course map: `E:\Matrix Analysis Learning`(课程地图与进度.md is the authoritative progress file).
 > Organised by topic rather than by lecture: one note per concept, extended as the course goes.
-> Sibling series: [[Functional Analysis for Machine Learning]] — norms, completeness, and (upcoming) Hilbert spaces are shared infrastructure; matrix norms (M10) will continue [[Normed Spaces]] rather than restart it.
+> Sibling series: [Functional Analysis for Machine Learning](../Functional%20Analysis/Functional%20Analysis%20for%20Machine%20Learning.md) — norms, completeness, and (upcoming) Hilbert spaces are shared infrastructure; matrix norms (M10) will continue [Normed Spaces](../Functional%20Analysis/Normed%20Spaces.md) rather than restart it.
 
 ## Topic notes
 
-- [[Four Fundamental Subspaces and Rank]] — column/null/row/left-null spaces, rank–nullity, orthogonal complements, solvability of $Ax=b$, notation interfaces LA/stats/DL (M1)
-- [[Orthogonal Projection and Least Squares]] — normal equations, projector $P$ and $I-P$, invertibility & PSD-ness of $A^{\mathsf T}A$, $P=QQ^{\mathsf T}$ and QR, rank-deficient case, regression interface (M2)
+- [Four Fundamental Subspaces and Rank](Four%20Fundamental%20Subspaces%20and%20Rank.md) — column/null/row/left-null spaces, rank–nullity, orthogonal complements, solvability of $Ax=b$, notation interfaces LA/stats/DL (M1)
+- [Orthogonal Projection and Least Squares](Orthogonal%20Projection%20and%20Least%20Squares.md) — normal equations, projector $P$ and $I-P$, invertibility & PSD-ness of $A^{\mathsf T}A$, $P=QQ^{\mathsf T}$ and QR, rank-deficient case, regression interface (M2)
 
 ## Course map (~20 lectures)
 

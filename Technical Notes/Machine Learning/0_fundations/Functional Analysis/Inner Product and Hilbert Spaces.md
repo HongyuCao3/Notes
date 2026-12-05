@@ -1,7 +1,7 @@
 # Inner Product and Hilbert Spaces
 
 > Scope: what an inner product is (and why it is called a *product*), Cauchy–Schwarz, orthogonality, the parallelogram test for "does this norm come from an inner product", and the definition of a Hilbert space. Source: functional analysis lecture L5.
-> Companion notes: [[Normed Spaces]], [[Banach Spaces and Completeness]], [[Induced Structures]], [[Closed vs Complete]], [[The Projection Theorem]].
+> Companion notes: [Normed Spaces](Normed%20Spaces.md), [Banach Spaces and Completeness](Banach%20Spaces%20and%20Completeness.md), [Induced Structures](Induced%20Structures.md), [Closed vs Complete](../../2_concept_clarification/Closed%20vs%20Complete.md), [The Projection Theorem](The%20Projection%20Theorem.md).
 
 ---
 
@@ -79,7 +79,7 @@ Caveat carried forward to L9: elements of $L^2$ are **equivalence classes** of f
 
 $$\lVert x\rVert:=\sqrt{\langle x,x\rangle},\qquad d(x,y):=\lVert x-y\rVert$$
 
-Both steps are *inductions* in the sense of [[Induced Structures]]: fixed construction, no extra choices. Information only decreases going down — inner product knows lengths **and** angles, the norm knows only lengths.
+Both steps are *inductions* in the sense of [Induced Structures](Induced%20Structures.md): fixed construction, no extra choices. Information only decreases going down — inner product knows lengths **and** angles, the norm knows only lengths.
 
 The direction is one-way: §7 gives the exact test for when a norm can be pulled back up.
 
@@ -151,7 +151,7 @@ So this is a **characterisation**, not merely a necessary condition — it marks
 $$\lVert f\rVert_\infty=\lVert g\rVert_\infty=1,\quad \lVert f+g\rVert_\infty=2,\quad\lVert f-g\rVert_\infty=1$$
 $$\text{LHS}=4+1=5,\qquad \text{RHS}=2+2=4 .$$
 
-One concrete pair suffices to kill it. Hence $(C[0,1],\lVert\cdot\rVert_\infty)$ is Banach ([[Banach Spaces and Completeness]] §5) but **not** Hilbert; likewise $\ell^p,L^p$ for $p\ne2$.
+One concrete pair suffices to kill it. Hence $(C[0,1],\lVert\cdot\rVert_\infty)$ is Banach ([Banach Spaces and Completeness](Banach%20Spaces%20and%20Completeness.md) §5) but **not** Hilbert; likewise $\ell^p,L^p$ for $p\ne2$.
 
 ---
 
@@ -159,11 +159,11 @@ One concrete pair suffices to kill it. Hence $(C[0,1],\lVert\cdot\rVert_\infty)$
 
 $$\text{Hilbert} = \text{inner product space} + \text{complete}$$
 
-where complete is the [[Banach Spaces and Completeness]] notion, under the norm induced in §4. Equivalently: a Banach space whose norm passes the §7 test.
+where complete is the [Banach Spaces and Completeness](Banach%20Spaces%20and%20Completeness.md) notion, under the norm induced in §4. Equivalently: a Banach space whose norm passes the §7 test.
 
 Standard list: $\mathbb{R}^n$, $\ell^2$, $L^2[a,b]$, $L^2(\Omega)$.
 
-**Why completeness is needed the moment inner products arrive.** The next theorem ([[The Projection Theorem]]) constructs a best approximation by building a sequence and showing it is Cauchy. Only completeness converts that into an element. This is the same existence-ticket pattern as [[Banach Spaces and Completeness]] §3 and [[Contraction Mappings and Fixed Points]] §4 step 3.
+**Why completeness is needed the moment inner products arrive.** The next theorem ([The Projection Theorem](The%20Projection%20Theorem.md)) constructs a best approximation by building a sequence and showing it is Cauchy. Only completeness converts that into an element. This is the same existence-ticket pattern as [Banach Spaces and Completeness](Banach%20Spaces%20and%20Completeness.md) §3 and [Contraction Mappings and Fixed Points](Contraction%20Mappings%20and%20Fixed%20Points.md) §4 step 3.
 
 Nesting worth memorising:
 
@@ -190,7 +190,7 @@ Relevant from L6 onward, where Fourier expansion in $e^{int}$ needs complex scal
 - **Cosine similarity between embeddings is $\cos\theta$**, and $\lvert\cos\theta\rvert\le1$ is Cauchy–Schwarz — not a separate fact.
 - **Correlation is cosine.** On centred variables in $L^2(\Omega)$: inner product = covariance, norm = standard deviation, $\cos\theta=\rho$, orthogonal = uncorrelated. $\lvert\rho\rvert\le1$ *is* C–S.
 - **Gradient alignment** across tasks is $\langle g_1,g_2\rangle_F$ bounded by $\lVert g_1\rVert_F\lVert g_2\rVert_F$ — same inequality, matrix instantiation.
-- Densities live in $L^1$, but **training objectives live in $L^2$**: both the diffusion denoising loss and the score-matching loss are squared $L^2$ distances, which is why [[The Projection Theorem]] answers "what is the optimal predictor".
+- Densities live in $L^1$, but **training objectives live in $L^2$**: both the diffusion denoising loss and the score-matching loss are squared $L^2$ distances, which is why [The Projection Theorem](The%20Projection%20Theorem.md) answers "what is the optimal predictor".
 
 ---
 
