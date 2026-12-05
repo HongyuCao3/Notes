@@ -27,12 +27,12 @@
      - $z_t = \mathcal{B}_e^o(O_t)$, e=encoder
      - state vector $z_t$ $\rightarrow$ latent space embedding
    - state-related brownian generator
-     - $\hat{z}_t = B_g^o(z_0, z_T, t) = (1-\frac{t}{T}z_0 + \frac{t}{T}z_T)$, g=generator
+     - $\hat{z}_t = B_g^o(z_0, z_T, t) = (1-\frac{t}{T})z_0 + \frac{t}{T}z_T$, g=generator
      - generate state in latent space
    - state-related brownian decoder:
      - $B_d^o$: d=decoder, MLP (parameters)
    - target:
-     - $min||B_d(\hat{z})t) - o_t||_2^2 - \log\sum_{i,j,k}\frac{e^\frac{sim(z_i, z_j)}{\tau}}{e^\frac{sim(z_i, z_j)}{\tau} + \sum_k e^\frac{sim(z_i, z_k)}{\tau}}$
+     - $min||B_d(\hat{z}_t) - o_t||_2^2 - \log\sum_{i,j,k}\frac{e^\frac{sim(z_i, z_j)}{\tau}}{e^\frac{sim(z_i, z_j)}{\tau} + \sum_k e^\frac{sim(z_i, z_k)}{\tau}}$
      - positive pairs $z_i, z_j$ closer , negative pairs $z_i, z_k$ apart
    - simulator
      - $\hat{r_t}, \hat{z_{t+1}^o} = \mathcal{S}(o_t, s_t)$ 

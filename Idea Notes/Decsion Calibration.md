@@ -13,7 +13,14 @@
  - $\hat{r}_{t+1} - r_{t+1} = p(\hat{x}_{t+1}, a_t;w_p) - r_{t+1}$
 
 ## Decision-maker Calibration
- - action bias: $\hat{a}_{t+1} - a_{t+1} = d(\hat{x}_t;w_d) - a_{t+1} \\= arg\max_a \pi(a, \hat{x}_t; w_d) - arg\max_a(\mathbb{E}[\sum_{t}^{T}\gamma^t r_{t+1}| s_t, a ]) \\ =  arg\max_a \pi(a, \hat{x}_t; w_d) - arg\max_a(\mathbb{E}[\sum_{t}^{T}\gamma^t \hat{r}_{t+1}| \hat{s}_t, a]) + arg\max_a(\mathbb{E}[\sum_{t}^{T}\gamma^t \hat{r}_{t+1}| \hat{s}_t, a]) - arg\max_a(\mathbb{E}[\sum_{t}^{T}\gamma^t r_{t+1}| s_t, a ]) \\ =\text{train error} + arg\max_a(\mathbb{E}[\sum_{t}^{T}\gamma^t \hat{r}_{t+1}| \hat{s}_t, a]) - arg\max_a(\mathbb{E}[\sum_{t}^{T}\gamma^t r_{t+1}| s_t, a ])$
+ - 直觉：用不完美的模型选行动，损失只来自两处：模型对真正最优行动估错了多少，以及对实际所选行动估错了多少。其他行动估得再离谱也不影响结果。（行动是离散的，argmax 不能相减，所以在效用层面拆分，而不是在行动层面相减。）
+ - regret 拆分：
+   $$U(a^*) - U(\hat a) = \big[U(a^*) - \hat U(a^*)\big] + \big[\hat U(a^*) - \hat U(\hat a)\big] + \big[\hat U(\hat a) - U(\hat a)\big]$$
+   $$U(a^*) - U(\hat a) \le \big|U(a^*) - \hat U(a^*)\big| + \big|\hat U(\hat a) - U(\hat a)\big|$$
+   - $U(a)$：行动 $a$ 的真实效用；序列决策中 $U(a) = \mathbb{E}[\sum_{k=t}^{T}\gamma^{k-t} r_{k+1} \mid s_t, a]$
+   - $\hat U(a)$：模型（预测器 + 决策者）估计的效用，即把 $r, s$ 换成 $\hat r, \hat s$
+   - $a^* = \arg\max_a U(a)$，$\hat a = \arg\max_a \hat U(a)$
+   - 中间项 $\le 0$，因为按定义 $\hat a$ 是模型眼中最好的行动，所以可以丢掉
 
 
 ## Predictor Counterfactual

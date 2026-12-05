@@ -28,8 +28,8 @@
   - strict best response
     - intuition: 
       - receiver $i$ get the prediction $h(x)$, calculate the utility $v_i(a_i', h(x))$ of every action $a_i' \in A_i$
-      - receiver $i$ choose the least utility action, the probability is 1
-    - $b_i(h(x), a_i)) = \left\{ \begin{aligned} 1\ & if a_i = argmin_{a_i' \in A_i} v_i(a_i',h(x)) \\ 0\ & otherwise\end{aligned} \right.$
+      - receiver $i$ choose the highest utility action (best response), the probability is 1
+    - $b_i(h(x), a_i)) = \left\{ \begin{aligned} 1\ & if a_i = argmax_{a_i' \in A_i} v_i(a_i',h(x)) \\ 0\ & otherwise\end{aligned} \right.$
   - decision calibration
     - intuition: the predictor can predict precise the outcome $Y$ if the receiver take action to $\downarrow$ <font color=red>receiver's utility</font>
     - $E_{f, (X, Y)\sim D} [Y-f(X)| argmax_a v_i(f(X), a) = a_i] = 0$
@@ -46,10 +46,10 @@
     - $\exists f \in \Delta H, DecCE(f) \leq \gamma$
   - sender's optimization problem
     - intuition: sender's utility $\uparrow$, satisfy decision calibrated
-    - $max_f E_{h\sim f} E_{(x,y)\in D} [\sum_{a\in A} u(a,y)\cdot b(h(x), a)] s.t. DecCE(f) \leq \gamma$
+    - $max_f E_{h\sim f} E_{(x,y)\sim D} [\sum_{a\in A} u(a,y)\cdot b(h(x), a)] s.t. DecCE(f) \leq \gamma$
       - $u(a, y)$: sender's utility function
-      - $E_{h\in f}$: average for predictor $f$
-      - $E_{(x,y)\in D}$: average for data samples
+      - $E_{h\sim f}$: average for predictor $f$
+      - $E_{(x,y)\sim D}$: average for data samples
       - $b(h(x), a)$: probability of action
       - $OPT(H, D, \gamma)$: best target value
   - optimal persuasive prediction
@@ -89,7 +89,7 @@
    - results:
      - $DecCE(\hat{f}) \leq \gamma + \epsilon$
      - swap regret $\leq 2mL(\gamma+\epsilon)$
-     - $E_{h\in \hat{f}}E_D[u(a,y)\cdot b(h(x), a)] \geq OPT(H, D, \gamma) -\epsilon$
+     - $E_{h\sim \hat{f}}E_D[u(a,y)\cdot b(h(x), a)] \geq OPT(H, D, \gamma) -\epsilon$
 
 ## Key Insights
  - calibrated predictor $\Leftrightarrow$ sender's signal mechanism in bayesian persuasion

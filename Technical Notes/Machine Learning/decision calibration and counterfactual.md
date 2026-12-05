@@ -12,7 +12,7 @@
      - $p^*(x) = \mathbb{E}[Y|X=x]$
  - decision-making problem 
    - $\mathcal{Y} \times \mathcal{A} \rightarrow \mathbb{R}$, $\mathcal{A}$ is actioin set
-   - all loss function set $\mathcal{L}_{all} = \{l: \mathcal{y} \times \mathcal{A} \rightarrow \mathbb{R}\}$
+   - all loss function set $\mathcal{L}_{all} = \{l: \mathcal{Y} \times \mathcal{A} \rightarrow \mathbb{R}\}$
    - $K$ action loss function set $\mathcal{L}^K = \{l: \mathcal{Y} \times \mathcal{A} \rightarrow \mathbb{R}, |\mathcal{A}| = K\}$
    - bayes decision problem
      - decision function: $\delta: \Delta^C \rightarrow \mathcal{A}$
@@ -25,7 +25,7 @@
    - softmax relaxation $\bar{B}^K = \{\bar{b}_w | \forall w \in \mathbb{R}^{K\times C}\}$
 
 ### Decision Calibration Definition
- - $l_{avg}(p_y, p_\delta, \delta) = \mathbb{E}_X\mathbb{}E_{Y \sim p_y(X)}[l(\hat{Y}, \delta(p_\delta(X)))]$
+ - $l_{avg}(p_y, p_\delta, \delta) = \mathbb{E}_X\mathbb{E}_{Y \sim p_y(X)}[l(Y, \delta(p_\delta(X)))]$
    - the first $p_y$ is to predict, the second $p_\delta$ is the decision base
  - $\mathcal{L}$-decision calibration: $\forall l \in \mathcal{L}, \forall \delta \in \Delta, l_{avg}(\hat{p}, \hat{p}, \delta) = l_{avg}(p^*, \hat{p}, \delta)$
    - while making decision on predicted result, the loss calculated by ground truth and prediction is the same
@@ -42,7 +42,7 @@
  -  $\hat{p}$ is $\mathcal{L}^K$-decision calibration $\Rightarrow$ $\exist \hat{p}_l$ distribution calibrated and optimal decision rule $\forall x \in \mathcal{X}, \delta_l(\hat{p}_l(x)) = \delta_l(\hat{p}(x))$
  - $\sup_{l\in \mathcal{L}^K} \frac{|l_{avg}(\hat{p}, \hat{p}, \delta) - l_{avg}(p^*, \hat{p}, \delta)|}{\sup_{a\in \mathcal{A}} \|l(\cdot, a)\|_2} = \sum_{a=1}^{K} \|\mathbb{E}[(\hat{Y}-Y)\mathbb{I}(\delta(\hat{p}(X))=a)]\|$
  - $\hat{p}$ is $(\mathcal{L}^K, \epsilon)$ decision calibrated $\Leftrightarrow$ $\sup_{b\in B^K}\sum_{a=1}^K \|\mathbb{E}[(\hat{Y} - Y) b(\hat{p}(X), a))]\|_2 \leq \epsilon$
- - <font color = red>$\sup_{\bar{b}\in \bar{B}^K}\sum_{a=1}^K\|\mathbb{E}[(\hat{Y}-Y)\bar{b}(\hat{p}(X), a)]\|  \Rightarrow \hat{p}$ is $(\mathcal{L}^K, \epsilon)$ decision calibrated</font>
+ - <font color = red>$\sup_{\bar{b}\in \bar{B}^K}\sum_{a=1}^K\|\mathbb{E}[(\hat{Y}-Y)\bar{b}(\hat{p}(X), a)]\|_2 \leq \epsilon \Rightarrow \hat{p}$ is $(\mathcal{L}^K, \epsilon)$ decision calibrated</font>
 
 
 ### Recalibration Algorithm

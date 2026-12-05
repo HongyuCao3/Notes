@@ -1,6 +1,6 @@
 # Unified Decision-making with Perturbation Framework
 
-(Robust Deep Reinforcement Learning Through Adversarial Attacks and Training : A Survey)[https://arxiv.org/abs/2403.00420]
+[Robust Deep Reinforcement Learning Through Adversarial Attacks and Training : A Survey](https://arxiv.org/abs/2403.00420)
 
 ## Partially Observable Markov Decision Process (POMDP)
  - set of states $S$
@@ -44,7 +44,7 @@
    - Observation alternations: alter observation function
    - Dynamics alterations: alter transition function
 
-### Adverbial Attack
+### Adversarial Attack
  - uncertainty sets $\mathcal{R}$
  - $\pi^* = arg\max_\pi \min_{\Phi\in \mathcal{R}} \mathbb{E}_{\phi \sim \tilde{\Phi}(\cdot|\pi)}\mathbb{E}_{\tau\sim\pi^{\phi, \Omega}}[R(\tau)]$
  - attack agent $\xi$
