@@ -124,7 +124,7 @@ Dec 5, 2026 · @Hongyu Cao
 
 ## 目录结构与命名
 
-新增一个顶层文件夹 `Insight Library/` 放工具卡和连接卡；问题卡继续放在已有的 `Research Opportunities/`；`Paper Notes/` 冻结，不再新增，逐篇笔记今后只记在 Notion。其余文件夹不动。
+新增一个顶层文件夹 `Insight Library/` 放工具卡和连接卡；问题卡继续放在已有的 `Research Opportunities/`；`Paper Notes/` 已于 2026-12-19 提炼完毕并移除，逐篇笔记今后只记在 Notion。其余文件夹不动。
 
 ```text
 Notes/
@@ -138,7 +138,6 @@ Notes/
 ├── Research Opportunities/       ← 问题卡（沿用现有状态约定）
 ├── Idea Notes/                   ← 成形的研究想法（不变）
 ├── Technical Notes/              ← 数学与概念基础（不变，从 Index 链接过去）
-├── Paper Notes/                  ← 冻结：只做压缩和迁移，不再新增
 ├── Research Workflow/            ← 不变（Leverage Principle 在这里）
 └── Weekly Review/                ← 不变，加一个回顾步骤（见下一节）
 ```
@@ -148,7 +147,7 @@ Notes/
 | `Technical Notes/` | 已经接近工具卡：概念、定理、直觉 | 不搬动；在 `00 Index.md` 里按主题链接过去 |
 | `Idea Notes/` | 成形的研究想法，常常由几张卡组合而成 | 不搬动；每个想法底部列出它用到的卡片 |
 | `Research Opportunities/` | 就是问题卡 | 不变；新问题卡按它的约定写 |
-| `Paper Notes/` | 逐篇笔记，和 Notion 重复 | 冻结；按第 6、8 节压缩，有价值的部分提炼成卡片 |
+| `Paper Notes/` | 逐篇笔记，和 Notion 重复 | 已移除（2026-12-19）；去向见 `00 Index.md` 的删除记录 |
 
 命名规则：
 
@@ -248,10 +247,10 @@ U(a^*) - U(\hat a) \le \big|U(a^*) - \hat U(a^*)\big| + \big|\hat U(\hat a) - U(
 ### 执行清单
 
 - [ ] **0. 准备。** 先 `git pull` 拉取最新版本；在改动前提交一次，方便回退。
-- [ ] **1. 建目录和索引。** 建 `Insight Library/Tools/`、`Insight Library/Bridges/` 和 `Insight Library/00 Index.md`。索引分四区：工具卡、连接卡、一句话条目、待观察；末尾按主题链接 `Technical Notes/`。
+- [x] **1. 建目录和索引。** 建 `Insight Library/Tools/`、`Insight Library/Bridges/` 和 `Insight Library/00 Index.md`。索引分四区：工具卡、连接卡、一句话条目、待观察；末尾按主题链接 `Technical Notes/`。
 - [ ] **2. 修正错误。** 按第 6 节的清单：「确定」类直接改；「待核实」类先在 Zotero 里打开原文对照，再改。第 10 条优先。每改一处有启发的，在对应卡片的「常见误读」里记一行。
 - [ ] **3. 写三张高优先卡片。** Decision Calibration、Decision-informed Information Acquisition、Simulator as Sender, Decision-maker as Receiver。第一张可以直接用第 3 节的示例。
-- [ ] **4. 压缩 `Paper Notes/`。** 每篇过一遍入库检验：通过的部分写成卡片或一句话条目；提炼完的原笔记直接删除，在 `Insight Library/00 Index.md` 的「删除记录」里记下路径和删除前的 commit。
+- [x] **4. 压缩 `Paper Notes/`。** 每篇过一遍入库检验：通过的部分写成卡片或一句话条目；提炼完的原笔记直接删除，在 `Insight Library/00 Index.md` 的「删除记录」里记下路径和删除前的 commit。
 - [ ] **5. 重写 Idea Note。** 把 `Idea Notes/Decsion Calibration.md` 重命名并重写：用 regret 拆分替换行动相减，底部列出它用到的卡片。
 - [ ] **6. 写剩下的种子卡片。** 第 7 节的中、低优先条目，两张问题卡按 `Research Opportunities/` 的约定写。
 - [ ] **7. 接入回顾。** 在 `Weekly Review/` 的模板里加入第 5 节的周回顾步骤。

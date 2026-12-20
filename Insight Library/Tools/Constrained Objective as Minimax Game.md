@@ -1,6 +1,6 @@
 # 带约束的学习，可以拆成「乘子罚最违反的约束、模型只做普通训练」的交替博弈
 
-> 类型：工具卡 · 状态：待核对（AI 起草素材包，2026-12-08；一句话与触发信号为候选，待你确认） · 来源：[Tang et al. 2025](https://arxiv.org/abs/2505.16141) §3；[Agarwal et al. 2018](https://arxiv.org/abs/1803.02453) · Notion 原页：（待补链接）
+> 类型：工具卡 · 状态：待核对（AI 起草；数值已于 2026-12-08 对照 arXiv 原文） · 来源：[Tang et al. 2025](https://arxiv.org/abs/2505.16141) §3；[Agarwal et al. 2018](https://arxiv.org/abs/1803.02453) · Notion 原页：（待补链接）
 
 ## 1. 一句话
 
@@ -59,21 +59,3 @@ $$
 
 - 交替做 min 和 max 不等于在解这个博弈：只有目标对 $f$ 线性（这里靠随机化）、对 $\lambda$ 线性时，平均策略才收敛到鞍点；而且要输出的是各轮模型的平均，不是最后一轮的模型。旧笔记里写的是「更新到纳什均衡、取最好的 $f$」，没有体现这两点。
 - 形式相同不等于保证相同：Counterfactual Fairness 那篇笔记里的目标也写成了 $\arg\min\arg\max$，并用交替 SGD 求解，但它对神经网络参数不是线性的，不享有上面的收敛保证。
-
----
-
-## 素材区（定稿时删掉）
-
-### 一句话的其他候选
-
-- 约束写成拉格朗日之后，求解就是一场博弈：一方用不后悔算法调罚分，另一方每轮只做一次普通训练。
-- 只要目标对随机化模型是线性的，带约束的训练就能归约成一串普通训练。
-
-### 触发信号的其他候选
-
-- 约束按很多组或很多区域分别写（每个子群、每个决策区域），约束个数很多。
-
-### 待并入后删除的旧笔记
-
-- `Paper Notes/By Research Field/Counterfactual/Achieving counterfactual fairness with imperfect structural causal model.md`：只作为「常见误读」里的反例，内容已提炼。
-- `Persuasive Prediction via Decision Calibration.md` 的 Method 部分：本卡已覆盖；整篇等卡片「Simulator as Sender」写完后再删。
