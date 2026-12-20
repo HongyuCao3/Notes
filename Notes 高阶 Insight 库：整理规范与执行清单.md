@@ -251,7 +251,7 @@ U(a^*) - U(\hat a) \le \big|U(a^*) - \hat U(a^*)\big| + \big|\hat U(\hat a) - U(
 - [ ] **1. 建目录和索引。** 建 `Insight Library/Tools/`、`Insight Library/Bridges/` 和 `Insight Library/00 Index.md`。索引分四区：工具卡、连接卡、一句话条目、待观察；末尾按主题链接 `Technical Notes/`。
 - [ ] **2. 修正错误。** 按第 6 节的清单：「确定」类直接改；「待核实」类先在 Zotero 里打开原文对照，再改。第 10 条优先。每改一处有启发的，在对应卡片的「常见误读」里记一行。
 - [ ] **3. 写三张高优先卡片。** Decision Calibration、Decision-informed Information Acquisition、Simulator as Sender, Decision-maker as Receiver。第一张可以直接用第 3 节的示例。
-- [ ] **4. 压缩 `Paper Notes/`。** 每篇过一遍入库检验：通过的部分写成卡片或一句话条目；提炼完的原笔记移到 `Paper Notes/_archive/`，或者搬到 Notion。不删除。
+- [ ] **4. 压缩 `Paper Notes/`。** 每篇过一遍入库检验：通过的部分写成卡片或一句话条目；提炼完的原笔记直接删除，在 `Insight Library/00 Index.md` 的「删除记录」里记下路径和删除前的 commit。
 - [ ] **5. 重写 Idea Note。** 把 `Idea Notes/Decsion Calibration.md` 重命名并重写：用 regret 拆分替换行动相减，底部列出它用到的卡片。
 - [ ] **6. 写剩下的种子卡片。** 第 7 节的中、低优先条目，两张问题卡按 `Research Opportunities/` 的约定写。
 - [ ] **7. 接入回顾。** 在 `Weekly Review/` 的模板里加入第 5 节的周回顾步骤。
@@ -260,7 +260,7 @@ U(a^*) - U(\hat a) \le \big|U(a^*) - \hat U(a^*)\big| + \big|\hat U(\hat a) - U(
 ### 边界规则
 
 - **先核对，再修改。** 待核实的条目不凭 AI 的判断直接改；对照原文后再动。
-- **只移动，不删除。** 旧笔记一律移到 `_archive/`；改名用 `git mv`，改完检查链接。
+- **删除靠 git 兜底。** 旧笔记提炼完直接删除，不建 `_archive/`：归档文件夹会一直出现在 AI 和 GitHub 浏览的范围里，而 git 历史本来就能找回。每次删除在 `00 Index.md` 的「删除记录」里记下路径和删除前的 commit，找回时用 `git show <commit>:<路径>`。改名用 `git mv`，改完检查链接。
 - **AI 起草要标状态。** Claude 写的卡片状态标「待核对」，你对过原文后改为「已核对」。
 - **先自己写，再让 AI 补。** 写卡前先自己写出「一句话」和「触发信号」，再让 AI 补其余字段。顺序反了，卡片会变成 AI 的理解，而不是你的；这和 Quick Card「先直觉、后 AI」是同一条规则。
 - **一张卡不超过一屏。** 写不下说明它包含了不止一个想法，应拆成两张。

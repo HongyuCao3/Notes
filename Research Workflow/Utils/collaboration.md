@@ -31,6 +31,19 @@ This template outlines the collaboration structure among **advisor**, **senior r
 
 ---
 
+## Presenting an Idea to Others
+
+When the junior researcher presents an idea or proposal, cover four parts in this order:
+
+| Part | Why it is needed |
+|---|---|
+| High-level idea | Listeners cannot follow method details before they know the point |
+| Difference from existing methods | This is where the novelty is judged |
+| Expected results | Shows the experiment design is already thought through |
+| Sentences for the paper | Draft wording that would convince a reviewer, tied to each sub-experiment |
+
+---
+
 ## 2. Collaboration Stages
 
 | Stage | Primary Contributor | Main Objective | Advisor’s Role | Senior Researcher’s Role |

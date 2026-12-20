@@ -94,6 +94,7 @@ Standard loss components can be cited, not formalized.
 ### Design Principles
 - Each subsection must directly address one issue raised in the Introduction
 - Emphasize findings and *why/when* the method works, not isolated numbers
+- Show the task is hard before showing the method works: report random, zero-shot, or naive baselines so the gap is visible (e.g. city navigation agents, [arXiv 2408.04168](https://arxiv.org/abs/2408.04168))
 
 ### Recommended Structure
 

@@ -99,6 +99,7 @@ Follow-the-line is the default, not a law. Deviate deliberately, and record whic
 2. **The line is cooling.** No entry from the group or the citing set in roughly 18 months, and no successor group has taken it over.
 3. **The load-bearing premise is the target.** Your intended contribution *is* an attack on the line's unquestioned premise. Then you are writing against the line, not on it, and the strategy's citation benefit does not apply — plan for a harder introduction.
 4. **No group owns the problem.** The problem you care about is addressed only by isolated one-off papers. Reconstruct the structure yourself and accept that it will take longer.
+   - One way to reconstruct it: take a widely used standard framework of the domain, sort the papers into its sub-areas, and count. Sub-areas with few papers are gap candidates, which you then check by hand. Example: an LLM-for-cybersecurity survey mapped papers onto the NIST framework and found Recover nearly empty ([arXiv 2402.00891](https://arxiv.org/abs/2402.00891)).
 
 ---
 
