@@ -59,6 +59,7 @@ Almost all of the above is measured on **NLP sentence/word embeddings**. The gen
 - [ ] **Is the anisotropy baseline predictable?** It is currently an empirical per-layer constant. Is there a theory (from the training objective, the softmax bottleneck, or token-frequency structure) that predicts it?
 - [ ] **Which inner product *should* one use?** Whitening = using the Mahalanobis inner product $\langle x,y\rangle_{\Sigma^{-1}}$. Is there a principled choice, or is metric learning the honest answer — i.e. the geometry must be **learned**, not assumed?
 - [ ] **Does any of this change conclusions already published?** Papers that report cosine similarities without a baseline correction may be reporting the anisotropy profile rather than the effect they claim. Worth spot-checking a few in the generative-model literature.
+- [ ] **Parameter space has the same problem (added 2026-12-20).** Model-merging papers measure task-vector conflict with cosine similarity in weight space (e.g. DeMe, CVPR 2025), which assumes the Euclidean inner product on parameters. The function-relevant inner product is closer to the Fisher metric (as in Fisher merging). Do conflict conclusions change under the Fisher inner product? See [Merging Criterion as Decision Calibration](../Insight%20Library/Bridges/Merging%20Criterion%20as%20Decision%20Calibration.md).
 
 ---
 

@@ -94,4 +94,14 @@ When designing a figure, map information to visual channels **by data type and p
 * Have I reserved **position** for the most critical information?
 * Is each visual channel used **consistently and unambiguously**?
 
+---
+
+## Method Figures: Draw the Mechanism, Not the Pipeline
+
+Added 2026-12-20, from reading DDM (CVPR 2025), SuperDiff (ICLR 2025) and TSV (CVPR 2025): all three method figures are system or pipeline diagrams, and none shows the key mechanism.
+
+* A box-and-arrow pipeline (router → experts → output) tells the reader **what is connected**, not **why it works**
+* Ask: what quantity changes and makes the method necessary? Plot **that quantity**, not the modules
+* Example: for composing generative models, draw a 2D toy as a row of panels over time $t$, colouring space by each expert's posterior weight. Near noise the colours are mixed; near data they split. One figure shows why dynamic weighting is needed
+* Keep the pipeline diagram for the appendix or as a small inset
 

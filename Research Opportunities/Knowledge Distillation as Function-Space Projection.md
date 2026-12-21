@@ -64,6 +64,7 @@ So there are **two parallel projection theories** in play — the Hilbert one (M
 - [ ] Convexified reference: compute the exact $L^2$ projection of a teacher onto (a) the span of the student's penultimate features, (b) an RKHS ball, and compare with the trained student. How much of the gap is optimisation and how much is the non-convexity of $\mathcal F_S$?
 - [ ] Does the distillation loss work as a **functional similarity measure** (see [Representation Similarity Measures](../Technical%20Notes/Machine%20Learning/0_fundations/Functional%20Analysis/Representation%20Similarity%20Measures.md))? It is an $L^2$ or KL distance between outputs, which is exactly the functional family — but it is asymmetric and unnormalised. Is there a normalised version, i.e. a "cosine similarity between two networks as functions"?
 - [ ] **Diffusion-specific**: consistency models and progressive distillation distil a *trajectory*, not a single function. What is the right space, and is there still a projection reading?
+- [ ] **Merging is the same question (added 2026-12-20).** Combining several models into one is a projection too: forward-KL barycentre = mixture (OR), reverse-KL barycentre = normalised geometric mean (AND). Distillation-based merging (DMM) is literally a projection of the experts onto the student class. Does the §4 Hilbert-vs-Bregman split explain when weight averaging behaves like AND and routing like OR? See [OR and AND Composition as m- and e-Projections](../Insight%20Library/Bridges/OR%20and%20AND%20Composition%20as%20m-%20and%20e-Projections.md).
 
 ---
 
