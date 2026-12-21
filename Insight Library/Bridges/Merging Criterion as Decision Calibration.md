@@ -1,6 +1,6 @@
 # 参数改动的大小不等于功能上的重要性；合并标准应该按决策来校准，而不是按幅度
 
-> 类型：连接卡（我的） · 状态：猜想（经验证据来自他人论文，待核对原文） · 涉及：[Decision Calibration](../Tools/Decision%20Calibration.md)、索引一句话条目 Regret Decomposition · 来源：TSV（CVPR 2025）；ResMerge（EMNLP 2026）；ACM（NeurIPS 2025）；Long-to-Short merging 研究（arXiv 2503.20641）；2026-12 调研对话
+> 类型：连接卡（我的） · 状态：部分已有工作（「按功能 / 行为而非幅度合并」已被大量覆盖；「用决策校准代替匹配、给出 regret 保证」仍是猜想） · 涉及：[Decision Calibration](../Tools/Decision%20Calibration.md)、索引一句话条目 Regret Decomposition · 来源：TSV（CVPR 2025）；ResMerge（EMNLP 2026）；ACM（NeurIPS 2025）；Long-to-Short merging 研究（arXiv 2503.20641）；2026-12 调研对话
 
 ## 一句话
 
@@ -36,8 +36,18 @@
 - ACM：用激活值引导、区分各层功能，长度和准确率都优于均匀合并
 - ResMerge：RL 专家的头部奇异方向冲突剧烈，残差部分更适合合并
 
+## 已有工作（2026-12-20 新意检索）
+
+「按功能或行为合并」已经是一个快速升温的方向，共同点是让合并模型在某些输入上**匹配**专家（L2、KL、log 概率差、动作一致率）：
+
+- 输出匹配流派：RegMean（把合并写成逐层线性回归）、Fisher merging、MaTS、RegMean++；[ACTMat](https://arxiv.org/abs/2604.01329) 做到了不需要数据
+- 按区域保住行为：[Learning Not to Interfere](https://arxiv.org/abs/2603.13467)（2026-03）在自己任务的输入上匹配专家、在其他任务的输入上匹配底座；[2609.18560](https://arxiv.org/abs/2609.18560) 发现合并前的功能分歧能预测合并损失
+- RL 和决策场景：[PSA](https://arxiv.org/abs/2612.03299)（2026-12）保住关键推理 token 上的专家与底座 log 概率差；[TCR](https://arxiv.org/abs/2611.25575)（2026-11）按执行轨迹校准机器人策略；Ethos（NeurIPS 2026）按动作分布判断可合并性；RAM（ACL 2026）
+
+还没被覆盖的只有一点：用**决策校准**（区域内无系统偏差）代替**匹配**（误差小），并给出合并策略的 regret 上界。匹配目标是决策校准误差的上界（同 Sim2Act 卡片里的 Jensen 关系），所以可能把容量浪费在不影响决策的误差上。
+
 ## 由此能做什么
 
-- 候选方向：按决策校准合并 RL 专家。先在小规模策略（如 gym 环境）上验证，再考虑 LLM 或 flow-RL 专家
+- 理论一步：证明「合并策略的 regret ≤ 专家决策区域上的决策校准误差之和」，把 PSA、TCR、Ethos 的匹配目标作为它的松弛。单独开线有拥挤赛道风险（见 Case Log 2026-12-20），优先在 Sim2Act 主线里作为扩展场景推导
 - 连回 Knowledge Edit 想法：「最少改动」也应按决策而不是按幅度衡量
 - 和 Sim2Act 主线共用工具：把「模拟器按决策校准」换成「合并模型按决策校准」

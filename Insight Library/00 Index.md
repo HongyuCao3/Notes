@@ -17,7 +17,7 @@
 | [Simulator as Sender, Decision-maker as Receiver](Bridges/Simulator%20as%20Sender%2C%20Decision-maker%20as%20Receiver.md) | 模拟器给决策者的信息，应该按决策来校准，而不是按逼真程度 | 猜想（Sim2Act 部分已确认） |
 | [Uncertainty as Adversary](Bridges/Uncertainty%20as%20Adversary.md) | 一个机制无法从数据里辨识时，不去猜它，而是让模型在它最坏的可能下仍然表现好 | 猜想（起点偏差与 Sim2Act 部分已确认） |
 | [Expert Router as Noisy-Sample Classifier](Bridges/Expert%20Router%20as%20Noisy-Sample%20Classifier.md) | 组合生成模型时的路由器，就是一个给带噪样本分类的分类器；训练路由器和「估计密度再套贝叶斯」求的是同一个后验。 | 已推导；时间步判据为猜想 |
-| [OR and AND Composition as m- and e-Projections](Bridges/OR%20and%20AND%20Composition%20as%20m-%20and%20e-Projections.md) | 把多个分布合成一个时，并集是正向 Kullback–Leibler（KL）散度的重心，交集是反向 KL 散度的重心。猜想：权重合并更像交集，路由更像并集 | 猜想 |
+| [OR and AND Composition as m- and e-Projections](Bridges/OR%20and%20AND%20Composition%20as%20m-%20and%20e-Projections.md) | 把多个分布合成一个时，并集是正向 Kullback–Leibler（KL）散度的重心，交集是反向 KL 散度的重心。权重合并近似交集、做不出并集（Diffusion Soup 2024；Du et al. 2023） | 已有工作 |
 | [Merging Criterion as Decision Calibration](Bridges/Merging%20Criterion%20as%20Decision%20Calibration.md) | 参数改动的大小不等于功能上的重要性；合并标准应该按决策来校准，而不是按幅度。 | 猜想 |
 
 ## 一句话条目

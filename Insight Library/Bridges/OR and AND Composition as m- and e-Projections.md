@@ -1,6 +1,6 @@
 # 把多个分布合成一个时，并集是正向 Kullback–Leibler（KL）散度的重心，交集是反向 KL 散度的重心
 
-> 类型：连接卡（我的） · 状态：猜想（两个 KL 重心的式子是信息几何的标准结论；「权重平均 ≈ AND」未验证） · 涉及：[Posterior-Weighted Mixture Velocity](../Tools/Posterior-Weighted%20Mixture%20Velocity.md)、问题卡 [Knowledge Distillation as Function-Space Projection](../../Research%20Opportunities/Knowledge%20Distillation%20as%20Function-Space%20Projection.md) §4 · 来源：SuperDiff（ICLR 2025）；Diffusion Soup（ECCV 2024）；2026-12 调研对话
+> 类型：连接卡（我的） · 状态：已有工作（两个 KL 重心是信息几何的标准结论；「权重平均 ≈ AND」已由 Diffusion Soup 用泰勒展开推出；「score 组合做不出 OR」见 Du et al. 2023） · 涉及：[Posterior-Weighted Mixture Velocity](../Tools/Posterior-Weighted%20Mixture%20Velocity.md)、问题卡 [Knowledge Distillation as Function-Space Projection](../../Research%20Opportunities/Knowledge%20Distillation%20as%20Function-Space%20Projection.md) §4 · 来源：SuperDiff（ICLR 2025）；[Diffusion Soup](https://arxiv.org/abs/2406.08431)（ECCV 2024）；[Du et al., Reduce, Reuse, Recycle](https://arxiv.org/abs/2302.11552)（ICML 2023）；[Golatkar et al., Training Data Protection with Compositional Diffusion Models](https://arxiv.org/abs/2308.01937)（2023）；2026-12 调研对话
 
 ## 一句话
 
@@ -37,17 +37,29 @@ $$
 | 组合目标 | KL 方向 | 结果分布 | 已知实现 | 行为 |
 | --- | --- | --- | --- | --- |
 | OR（并集） | 正向，m-投影 | 混合 | DDM、SuperDiff-OR、路由 | mode covering |
-| AND（交集） | 反向，e-投影 | 几何平均 | product of experts；Diffusion Soup 声称权重平均近似于此 | mode seeking |
+| AND（交集） | 反向，e-投影 | 几何平均 | product of experts；权重平均（Diffusion Soup 用泰勒展开推出） | mode seeking |
 
 ## 在哪里不成立
 
-- 「权重平均 ≈ 几何平均」目前只有 Diffusion Soup 的论证，可能只在微调改动小、近似线性的区域成立
+- 「权重平均 ≈ 几何平均」依赖线性化，只在从同一底座微调、改动小的区域成立
 - SuperDiff 的 AND 定义为「在各模型下密度相等」，和乘积式交集不是同一个对象
 - 各分布的支撑几乎不重叠时，几何平均接近零，交集为空，AND 没有意义
 
+## 已有工作（2026-12-20 新意检索）
+
+两步推理「权重平均 ≈ 输出平均 ≈ 几何平均」已经有人做完，不能作为新贡献：
+
+- Diffusion Soup（ECCV 2024）：用泰勒展开说明，从同一底座微调的模型做权重平均，近似从几何平均中采样；联合训练的单体模型则从算术平均中采样
+- Du et al.（ICML 2023）：score 可以相加得到乘积，但不能相加得到混合；混合需要能给出概率的模型
+- Golatkar et al.（2023）：混合的 score 需要一个分类器做模型选择；各分量在分布上接近时，可以用 score 的朴素平均代替分类器
+
+所以「合并 ≈ AND、路由 ≈ OR」是两篇已有结果的直接推论，以及「高噪声时平均就够」的直觉也已被用过。
+
 ## 由此能做什么
 
-- 猜想（待验证后可升级为标题）：参数平均更像在取交集，路由更像在取并集；所以合并适合「同时满足」，路由适合「各自覆盖」
-- 候选方向：在二维 toy 上训练 2 到 4 个 flow 模型，比较参数平均后的样本更接近混合分布还是几何平均（用 KL 衡量）
-- 可证伪预测：如果到 2027 年 1 月底，大多数设置下合并样本并不比混合分布更接近几何平均，猜想不成立
-- 若成立，可以统一解释：安全合并、长短推理合并有效（交集型需求），多技能合并失败、路由胜过合并（并集型需求）
+- 作为背景知识：解释合并在交集型需求上有效（安全合并、长短推理），在覆盖型需求上失败（多技能合并、路由胜过合并）
+- 剩下较薄的角度：线性化在扩散或 flow 模型的哪个时间步、哪一层先失效（问题价值偏低）
+
+## 常见误读
+
+- 2026-12 曾以为「权重合并 ≈ 取交集、做不出并集」是新观点，并据此规划了一个研究方向；查新后发现 Diffusion Soup（2024）和 Du et al.（2023）已经覆盖。教训：从已有论文的一句「声称」出发的推论，先查原文和它的前作，再估新意
